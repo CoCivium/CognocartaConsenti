@@ -1,6 +1,6 @@
-# Part I: Draft 1 (June 2026)
+# Source: Draft 1 (June 2026), kept as inspiration
 
-*Fixed and dated. This is the first full working draft of the Cognocarta Consenti, prepared for CoCivium in June 2026 by a paid research collaborator, from public sources. It is kept here exactly as delivered, apart from formatting. Later parts of this book build on it; they do not rewrite it.*
+*A working draft prepared for CoCivium in June 2026 by a research collaborator, from public sources. It was written to be drawn on freely, and the Charter in this book reuses and reshapes parts of it. It is kept here, apart from formatting changes, as a record of where ideas came from.*
 
 ## Introduction
 

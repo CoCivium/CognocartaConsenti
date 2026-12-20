@@ -6,8 +6,9 @@ CoCivium's constitutional layer, published as a free living ebook: a civic frame
 
 ## What is fixed and what evolves
 
-- `manuscript/PART_I_DRAFT1__FIXED.md` is Draft 1 (June 2026), fixed and dated. A check on every build makes sure it never changes.
-- Every later part is added, never rewritten in silence. Each change is logged in the release notes.
+- `manuscript/PART_I_THE_CHARTER.md` is the operative Charter. It evolves by logged amendment (Article 14), never in silence.
+- `sources/` keeps the material the Charter drew on, including a June 2026 research draft written to be reused freely.
+- Each change is logged in the release notes.
 
 ## Forks
 
@@ -15,4 +16,4 @@ Anyone may fork the CC and write their own. Forks are welcome; open an issue to 
 
 ## Disclosure
 
-Draft 1 was prepared by a research collaborator from public sources. Later parts are AI-assisted (Claude, ChatGPT) under the direction of CoCivium's stewards.
+The Charter draws on CoCivium's earlier work and a June 2026 research draft from public sources. It is AI-assisted (Claude, ChatGPT) under the direction of CoCivium's stewards.

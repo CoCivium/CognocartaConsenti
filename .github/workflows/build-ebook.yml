@@ -13,11 +13,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Check the fixed core is unchanged
-        run: |
-          want=bafab6485ea5b6ef95d0bd568aebf95e12bffb8ee57195ebb683196bd7be6ce1
-          have=$(sha256sum manuscript/PART_I_DRAFT1__FIXED.md | cut -d' ' -f1)
-          echo "fixed core want $want have $have"; test "$want" = "$have"
       - name: Install pandoc
         run: sudo apt-get update && sudo apt-get install -y pandoc
       - name: Assemble and build

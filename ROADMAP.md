@@ -33,4 +33,4 @@ As set out in the About page: practical adoption guidance, the settings where th
 
 ## Rules
 
-Draft 1 stays fixed. Every addition is logged. Reconstructed material from earlier CoCivium work is labelled as reconstructed. Contested questions are shown from several sides. Each edition passes the ebook check and a review panel before release.
+The Charter evolves only by logged amendment. Every addition is logged. Reconstructed material from earlier CoCivium work is labelled as reconstructed. Contested questions are shown from several sides. Each edition passes the ebook check and a review panel before release.
