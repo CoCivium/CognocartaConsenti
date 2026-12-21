@@ -78,6 +78,30 @@ These are areas the charter addresses that national constitutions rarely or neve
 22. **Disagreement framed as a contribution**, and **plain language as a duty** (Art 6.2, 6.4).
 23. **Restorative ordering of remedies**: repair, then prevention, then punishment (Art 12.3).
 
+## Coverage note: compute concentration
+
+> *The bigger the engine, the closer the watch.*
+
+**The question.** Modern AI, and much else, runs on compute: specialised chips, the data centres that house them, the energy and water that cool them, and the cloud services that rent them out. A small number of organisations hold a large share of it. Whoever holds compute increasingly decides which systems get built, who may use them, and on what terms. No national constitution we checked addresses this at constitutional level, which is unsurprising: the issue is new. It belongs in this map because it is exactly the kind of power the Charter exists to keep lendable rather than owned.
+
+**What the Charter already says.** Classified as **Position (partial)**.
+
+- No company or machine may hold power that cannot be reviewed, challenged and ended (Art 3.1), and review grows with power (Art 3.3).
+- The powerful are watched more closely than the people (Art 4.1).
+- The digital commons is a commons; public-benefit software built with public money stays open, and users share in care in proportion to use (Art 9.1, 9.3, 9.4).
+- No one may be forced to use a particular technology to get essential services (Art 11.3), and systems that could cause wide harm are tested in the open, with a way to stop them (Art 11.4).
+- Major decisions state their effect on future generations and their cost of reversal (Art 8.2), which covers the long life and heavy footprint of compute infrastructure.
+
+**What is not yet said.** The Charter does not yet speak directly to who owns compute, whether some of it should be kept as a commons, or how concentration is checked. Three proposals, offered as options for a future edition and to be piloted first under Article 14:
+
+1. **Who owns compute: disclose it.** Any holder of compute above a published threshold reports, in public, how much it holds and for what broad purposes, as a receipt under Article 4. Communities set the threshold and revisit it as technology changes.
+2. **Keep a compute commons.** Compute paid for with public money is held as a commons (Art 9): open to research, teaching, public-interest work and small communities on fair, published terms, and never quietly enclosed. Essential public services keep a way out: their data and systems can be moved to another provider without losing what the public paid for (Art 2.3, Art 15.3).
+3. **Check concentration.** An independent watchdog (Art 31) reports at regular intervals on how concentrated compute is, who depends on whom, and what it would cost to switch. Where one holder controls so much that others cannot leave, review intensifies (Art 3.3) and the community decides, in public, what to do about it.
+
+**Options a community might choose between.** Building public compute, sharing it among communities (Art 7.3), buying access under strict exit terms, or relying on competition law with regular public reporting. Each has costs. The Charter asks only that the choice be made in the open, with receipts, and with a way back.
+
+**Further reading.** Girish Sastry, Lennart Heim, Haydn Belfield and others, "Computing Power and the Governance of Artificial Intelligence" (2024), arXiv:2402.08797. Jai Vipra and Anton Korinek, "Market Concentration Implications of Foundation Models" (Brookings, 2023; arXiv:2311.01550). OECD, "A Blueprint for Building National Compute Capacity for Artificial Intelligence", *OECD Digital Economy Papers* No. 350 (2023). Lina M. Khan, "Amazon's Antitrust Paradox", *Yale Law Journal* 126 (2017), on why low prices alone do not show that concentration is harmless. Elinor Ostrom, *Governing the Commons* (1990), and Part II of this book.
+
 ---
 
 ## What comes next

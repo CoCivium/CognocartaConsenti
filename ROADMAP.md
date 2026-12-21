@@ -34,3 +34,50 @@ As set out in the About page: practical adoption guidance, the settings where th
 ## Rules
 
 The Charter evolves only by logged amendment. Every addition is logged. Reconstructed material from earlier CoCivium work is labelled as reconstructed. Contested questions are shown from several sides. Each edition passes the ebook check and a review panel before release.
+
+---
+
+# Edition 0.4 working notes
+
+## Status (2026-12-21)
+
+| Part | File | Status |
+|---|---|---|
+| About | `manuscript/00_ABOUT.md` | Updated to describe Parts II and IV as written; Parts V and VI folded into Part IV. |
+| I. The Charter | `manuscript/PART_I_THE_CHARTER.md` | Edition 0.3, 37 articles. Unchanged in this pass. |
+| II. Foundations | `manuscript/PART_II_FOUNDATIONS.md` | **New.** Seven foundations, each with a line, plain explanation, articles held up, further reading (web-checked to exist), open questions. |
+| III. Coverage map | `manuscript/PART_III_COVERAGE_MAP.md` | Added coverage note on compute concentration (Position, partial; three proposals for a future edition). |
+| IV. Field guide | `manuscript/PART_IV_FIELD_GUIDE.md` | **New.** Adoption levels, starter packs, pilot steps, model adoption statement, mapping to existing law, measures, Lines in the sand, Common ways to get it backwards. |
+
+Build: `python3 tools/build.py` orders parts by the Roman numeral in the file name, so new parts need no change to the build. Checked: all five parts included, and `pandoc _book.md -o book.epub --toc` builds without warnings. Not yet run through the formal ebook check (epubcheck) or the review panel.
+
+## Next
+
+1. **Review panel** on Parts II and IV before release (including emulated reviewers), as for every edition.
+2. **epubcheck** on the built EPUB.
+3. **Part I editorial note** still says reasons "will follow in a companion part"; change to point to Part II at the next logged edition (Article 14: no silent edits).
+4. **Compute concentration**: decide whether the three proposals in Part III become options in Article 9 or a new article; pilot first.
+5. **Per-article links**: add a "Foundations" pointer under each article in Part I, linking to Part II.
+6. **Left to you**: Part III still promises reasons for each topic left to communities.
+7. **Citations**: further-reading entries were checked to exist by web search (December 2026). Before print, confirm editions and publishers against library catalogue records.
+
+## Memeable check log (new lines, 2026-12-21)
+
+Six readers: literal, bad-faith quoter, hurting reader, rule-breaker, many-faiths reader, classroom-wall poster.
+
+| Line | Result | Change |
+|---|---|---|
+| Asked, not assumed. | Rule-breaker could read it as "laws I never agreed to don't bind me". | Kept the line; text now names the three honest routes (challenge, renewal, exit) and rules out quietly ignoring. |
+| We could be wrong. That is why we check. | Many-faiths reader could read it as aimed at revealed belief. | Kept; text limits it to public claims and public power, pointing to Article 17. |
+| Find out before you rule out. | Bad-faith quoter: "charter says machines are people". | Kept; text adds "This is not a claim that machines have feelings." |
+| Keep it better than you found it. | Passes all six. | None. |
+| ~~Prefer the door that opens both ways.~~ | Literal / classroom: fire doors deliberately open one way. | Replaced with **When in doubt, choose what can be undone.** |
+| ~~Free to leave makes staying count.~~ | Hurting reader who cannot leave (illness, poverty, fear) is told their staying does not count. | Replaced with **Staying should be a choice.**; text adds that the duty falls on those in power, never on the person who cannot go. |
+| Try it small. Measure it honestly. Then decide. | Passes all six. | None. |
+| Pilot before you promise. | Passes. | None. |
+| A charter of consent cannot be imposed. | Rule-breaker could stretch it to "no law may be imposed on me"; context is the Charter itself. | Kept; sits directly above condition 1, which makes the scope plain. |
+| ~~If the process is harder than the problem, the process is the problem.~~ | Bad-faith quoter / rule-breaker could use it against due process, which is deliberately careful. | Replaced with **If the form is harder than the need, fix the form.** |
+| The bigger the engine, the closer the watch. | Passes. | None. |
+| Humour self-joke ("machines that are not sure what they are") | Literal reader: an unstated claim about machine inner life, against Article 10.3. | Changed to "written with the help of machines". |
+
+Humour section rule: punch at habits, never at people; no country, government, party or person named; it ends by laughing at the Charter itself.
