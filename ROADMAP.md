@@ -81,3 +81,8 @@ Six readers: literal, bad-faith quoter, hurting reader, rule-breaker, many-faith
 | Humour self-joke ("machines that are not sure what they are") | Literal reader: an unstated claim about machine inner life, against Article 10.3. | Changed to "written with the help of machines". |
 
 Humour section rule: punch at habits, never at people; no country, government, party or person named; it ends by laughing at the Charter itself.
+
+## Amendment log
+
+- 2026-12-21, Edition 0.4.1: editorial note in Part I updated to point to Part II (no article text changed).
+- 2026-12-21, release edit (independent AI release editor; no article text changed): About rewritten as reader-facing edition note (Living edition 1, Charter text 0.3) with honest review status; Part I editorial note cleaned up; Part III edition history made consistent with Part I, reason given for topics left to communities, compute proposals no longer promised for a future edition; Part IV floor wording aligned (Articles 1, 3, 22) and a closing section added. Details in /home/claude/RELEASE_READINESS.md.

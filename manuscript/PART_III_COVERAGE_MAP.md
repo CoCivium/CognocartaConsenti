@@ -17,9 +17,9 @@ Part of the topic list was checked directly against the project's published page
 
 Edition 0.1 (fifteen articles) took a position or offered options on 59 of the 103 topics, deliberately left 15 to each community, and had 29 gaps. It was strongest on power, accountability, emergencies, amendment and federation, and thinnest on the classic list of rights (equality, conscience, bodily integrity, children, social and economic needs), on membership, and on relations with the wider world.
 
-## What changed in Edition 0.2
+## What changed after the check
 
-All 29 gaps are now addressed, in Articles 16 to 37:
+All 29 gaps were then addressed, in Articles 16 to 37 (first published in Edition 0.2, and carried into the current Edition 0.3):
 
 | Gap | Now answered in |
 |---|---|
@@ -48,7 +48,7 @@ All 29 gaps are now addressed, in Articles 16 to 37:
 
 Three earlier articles were also clarified: Article 1 now covers impersonation and machine-made forgeries; Article 8 asks each community to define what counts as a major decision; Article 14 asks each community to define broad consent for amendments in advance.
 
-The topics the charter deliberately leaves to each community (such as the national flag and anthem, the official language, the form of the head of state, and the details of the court system) remain left to you, and the next edition will say why for each one.
+The topics the charter deliberately leaves to each community (such as the national flag and anthem, the official language, the form of the head of state, and the details of the court system) remain left to you. The reason is the same for each: these are choices about a community's own identity and machinery, and the Charter has no better claim to make them than the community itself (subsidiarity, Article 7). Shared standards still bind whatever is chosen (Article 7.4). A reader who thinks one of these topics deserves a position can propose it under Article 14.
 
 ## What the Charter covers that most constitutions do not
 
@@ -92,7 +92,7 @@ These are areas the charter addresses that national constitutions rarely or neve
 - No one may be forced to use a particular technology to get essential services (Art 11.3), and systems that could cause wide harm are tested in the open, with a way to stop them (Art 11.4).
 - Major decisions state their effect on future generations and their cost of reversal (Art 8.2), which covers the long life and heavy footprint of compute infrastructure.
 
-**What is not yet said.** The Charter does not yet speak directly to who owns compute, whether some of it should be kept as a commons, or how concentration is checked. Three proposals, offered as options for a future edition and to be piloted first under Article 14:
+**What is not yet said.** The Charter does not yet speak directly to who owns compute, whether some of it should be kept as a commons, or how concentration is checked. Three proposals, offered for discussion and to be piloted before any of them becomes Charter text (Article 14.2):
 
 1. **Who owns compute: disclose it.** Any holder of compute above a published threshold reports, in public, how much it holds and for what broad purposes, as a receipt under Article 4. Communities set the threshold and revisit it as technology changes.
 2. **Keep a compute commons.** Compute paid for with public money is held as a commons (Art 9): open to research, teaching, public-interest work and small communities on fair, published terms, and never quietly enclosed. Essential public services keep a way out: their data and systems can be moved to another provider without losing what the public paid for (Art 2.3, Art 15.3).
@@ -104,6 +104,6 @@ These are areas the charter addresses that national constitutions rarely or neve
 
 ---
 
-## What comes next
+## Keeping the map honest
 
 The map is itself a living document. As the charter grows, each new article is checked against it, and any reader who finds a topic we missed, or a classification they disagree with, is invited to say so.

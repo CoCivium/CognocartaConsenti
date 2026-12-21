@@ -1,6 +1,6 @@
 # Part IV: A Field Guide for Governments and Authorities
 
-*For anyone who holds public power and wonders whether some of this Charter could work where they are: a national ministry, a city council, a regulator, a school board, a cooperative, a professional body, a platform that governs its users. It explains how to adopt a little or a lot, how to pilot it, how to fit it alongside the laws you already have, and how to tell whether it is working. It also says plainly where the Charter does not fit, and closes with a few gentle jokes at the expense of habits every authority on Earth has been guilty of, including, at the very end, this Charter.*
+*For anyone who holds public power and wonders whether some of this Charter could work where they are: a national ministry, a city council, a regulator, a school board, a cooperative, a professional body, a platform that governs its users. It explains how to adopt a little or a lot, how to pilot it, how to fit it alongside the laws you already have, and how to tell whether it is working. It also says plainly where the Charter does not fit, and ends with a few gentle jokes at the expense of habits every authority on Earth has been guilty of, including, last of all, this Charter.*
 
 > *Pilot before you promise.*
 
@@ -110,7 +110,7 @@ The Charter is offered to everyone, but it does not fit everywhere. Saying so is
 1. **Where it would be imposed.** A charter built on consent cannot honestly be forced on a community by an outside power, a conqueror or a donor's condition. If adoption is not freely chosen by those it governs, it is not adoption. *Not here: offer it, and wait to be asked.*
 2. **Where people cannot safely speak.** If disagreeing with authority puts a person, or their family, in danger, the Charter's tools of challenge and participation become traps that identify dissenters. Do not open a comment box where commenting is punished. *Not yet: protection of speech comes first.*
 3. **Where nothing can be reviewed and nothing may be built to review it.** The Charter assumes that somewhere, someone independent can look. Where every check is controlled by the power being checked, and no independent office may be created, receipts and watchdogs become theatre. *Not here: the Charter would lend respectability to what it exists to prevent.*
-4. **Where the floor is being broken.** Where people are tortured, killed by public authority, or held without review (Articles 1, 3, 22, 23), adopting the Charter's procedural articles would be a decoration on a wound. *Not under the name: the floor comes first.*
+4. **Where the floor is being broken.** Where people are tortured, killed by public authority, or held without review (Articles 1, 3 and 22, with the detention safeguards of Article 23), adopting the Charter's procedural articles would be a decoration on a wound. *Not under the name: the floor comes first.*
 5. **Where survival is the only task.** In the first hours of a disaster, in active armed conflict, or where basic services have collapsed, the priority is keeping people alive. The Charter's own emergency article applies, and its end dates matter; but asking for receipts from a rescue team is not the point. *Later: return as soon as the emergency is honestly over, and remember Article 13.*
 6. **Where people have their own working order and have not asked.** Communities with long-standing, consensual ways of governing themselves, including many first peoples, do not need a charter brought to them. *Only if invited, and on their terms (Article 26).*
 7. **Where it would be used as a mask.** If an authority wants the Charter's name for its reputation while ignoring its articles, the most useful thing the Charter can do is decline to be used. Any reader may compare what an authority says it adopted with what it does, and say so in public.
@@ -158,3 +158,9 @@ Where these conditions are present, the honest course is usually smaller, not la
 **And this Charter.** In fairness: a document that preaches plain language and runs to thirty-seven articles, written with the help of machines, which describes itself as humble at some length. We know. Please tell us where we got it backwards too (Article 14). We will log it, and we will try to laugh first.
 
 > *If the form is harder than the need, fix the form.*
+
+## A last word
+
+Nothing in this book asks for belief. It asks for a small trial, an honest measure and a public record, and it asks to be dropped where it does not help. If one article, tried somewhere small, leaves one office more answerable and one person better heard, the Charter has earned its next edition. If not, say so in public, and we will log what you found.
+
+> *Power is lent, never owned.*
