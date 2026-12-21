@@ -13,4 +13,7 @@ This book is a living edition. It grows in parts:
 
 Anyone may fork the CC and write their own version. Forks are welcome and will be listed.
 
-**How this book is made.** The Charter draws on CoCivium's earlier work and on a June 2026 research draft prepared from public sources (kept in the repository as a source). It is written with AI assistance (Claude and ChatGPT) under the direction of CoCivium's stewards, and say so. Every edition passes a formal ebook check and a review panel before release. Source and history: github.com/CoCivium/CognocartaConsenti.
+**How this book is made.** The Charter draws on CoCivium's earlier work and on a June 2026 research draft prepared from public sources (kept in the repository as a source). It is written with AI help, and says so: Claude (made by Anthropic) leads the drafting; ChatGPT (made by OpenAI) reviews and polishes; open-source models and tools (pandoc, the W3C EPUBCheck and others) build and check it; and FU (Ficus Unbound), CoCivium's own proto-IA, is learning to take part. The credit is left open: any mind or person who improves the Charter joins the list. The work is directed by CoCivium's stewards, among them rick Ballard, a retired serial co-founder who consults pro bono for pay-it-forward causes; his field is strategy pivots for the world after AI (and after IA). Contact:
+
+![Contact email address, shown as a picture](cover/contact.png)
+ Every edition passes a formal ebook check and a review panel before release. Source and history: github.com/CoCivium/CognocartaConsenti.
