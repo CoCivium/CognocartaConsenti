@@ -1,6 +1,6 @@
 # Part I: The Charter
 
-*Edition 0.2, December 2026. Articles 16 to 37 were added in this edition after checking the Charter against the topics the world's constitutions address (see Part III); earlier articles keep their numbers, and three were clarified. Plain operative text. Each article states a position, then the options a community may choose from where reasonable people differ. The reasons behind each article will follow in a companion part. Anyone may adopt, adapt, test or fork any article.*
+*Edition 0.3, December 2026. Each article now opens with a single line meant to be remembered; the numbered clauses beneath it are the precise text, written plainly enough to be read by people and by machines alike. Articles 16 to 37 were added in this edition after checking the Charter against the topics the world's constitutions address (see Part III); earlier articles keep their numbers, and three were clarified. Plain operative text. Each article states a position, then the options a community may choose from where reasonable people differ. The reasons behind each article will follow in a companion part. Anyone may adopt, adapt, test or fork any article.*
 
 ## Preamble
 
@@ -12,12 +12,16 @@ We claim no perfection. This charter can be wrong, and says so. It is offered as
 
 ## Article 1: Dignity
 
+> *No one is a means, a number or a cost.*
+
 1. Every person has inherent dignity, which no office, majority, market or machine may cancel.
 2. No one may be treated merely as a means, a data source or a cost.
 3. Dignity includes the right to be heard before decisions that bear heavily on one's life.
 4. No one may be impersonated, or have words or images falsely attributed to them, in ways that deceive others or harm their standing. This includes forgeries made by machines.
 
 ## Article 2: Consent
+
+> *What is given freely can be taken back.*
 
 1. Authority under this charter rests on consent that is informed, specific and revocable.
 2. Consent to one thing is not consent to everything. Consent given for one purpose does not extend to another.
@@ -28,6 +32,8 @@ We claim no perfection. This charter can be wrong, and says so. It is offered as
 
 ## Article 3: No Crowns
 
+> *Power is lent, never owned.*
+
 1. No person, office, family, company, party or machine may hold power that cannot be reviewed, challenged and ended.
 2. Every office has a term, a successor process, and a way to be removed for cause.
 3. Power over others is lent, not owned. The more power an office holds, the more often and more openly it is reviewed.
@@ -37,6 +43,8 @@ We claim no perfection. This charter can be wrong, and says so. It is offered as
 
 ## Article 4: Accountability Without Mass Surveillance
 
+> *Watch the powerful, not the people.*
+
 1. Those who hold power are watched more closely than those who do not.
 2. Public decisions leave public records: who decided, on what evidence, by what rule, with what result. These records are receipts and are kept where anyone can read them.
 3. People are not placed under general surveillance in order to govern them. Watching a person requires a specific, reviewable reason and has an end date.
@@ -44,11 +52,15 @@ We claim no perfection. This charter can be wrong, and says so. It is offered as
 
 ## Article 5: Truthfulness
 
+> *Show the evidence. Say how sure you are.*
+
 1. Public bodies must not knowingly deceive the public.
 2. Claims made to justify a decision must show their evidence, and say how confident they are.
 3. Errors are recorded and corrected in the open. Admitting a mistake is never in itself grounds for punishment.
 
 ## Article 6: Participation and Challenge
+
+> *Disagreement is a contribution.*
 
 1. Everyone affected by a decision may take part in making it, in ways proportionate to how much it affects them.
 2. Participation must be possible without wealth, special skill or connections. Plain language is a duty.
@@ -59,12 +71,16 @@ We claim no perfection. This charter can be wrong, and says so. It is offered as
 
 ## Article 7: Subsidiarity and Voluntary Federation
 
+> *Decide close to those who live with the decision.*
+
 1. Decisions are made at the smallest level able to make them well.
 2. Communities may govern themselves, join with others, and leave arrangements they no longer consent to, on fair terms that protect the people affected.
 3. A federation exists to do together what members cannot do alone. It does not own its members.
 4. Shared standards (rights, safety, the commons) bind every level and cannot be voted away locally.
 
 ## Article 8: Stewardship and Future Generations
+
+> *We hold the world in trust for those not yet born.*
 
 1. The present holds the world in trust for those who come after.
 2. Every major decision states its expected effects on future generations, and the cost of reversing it.
@@ -75,12 +91,16 @@ We claim no perfection. This charter can be wrong, and says so. It is offered as
 
 ## Article 9: The Commons
 
+> *Kept, not owned.*
+
 1. Some things belong to everyone and no one: water, knowledge, language, shared records, the digital commons.
 2. Commons are kept, not owned. They may be used, not enclosed.
 3. Those who use a commons share in its care, in proportion to their use.
 4. Public knowledge and public-benefit software built with public resources stay open to the public.
 
 ## Article 10: Minds of Many Kinds
+
+> *Study before you judge. No mind wears a crown.*
 
 1. This charter recognises that societies may come to include minds that were not born: synthetic minds, intelligent agencies and kinds not yet imagined.
 2. Their standing is a question to be studied, not assumed. Communities neither declare such minds to be persons by default nor rule out that some may be.
@@ -92,6 +112,8 @@ We claim no perfection. This charter can be wrong, and says so. It is offered as
 
 ## Article 11: Technology Accountable to People
 
+> *Machines serve people, not the other way round.*
+
 1. Technology serves people and the commons, not the other way round.
 2. Automated decisions that significantly affect a person must be explainable to that person, open to human review, and reversible where harm is shown.
 3. No one may be forced to use a particular technology to receive essential public services.
@@ -99,17 +121,23 @@ We claim no perfection. This charter can be wrong, and says so. It is offered as
 
 ## Article 12: Disputes
 
+> *Listen first. Repair before you punish.*
+
 1. Disputes are settled by listening first: mediation, then fair hearing, then independent decision.
 2. Everyone has the right to know the case against them, to answer it, and to an impartial decider.
 3. Remedies aim first at repair, then at prevention, and only then at punishment.
 
 ## Article 13: Emergencies
 
+> *Every emergency has an end date.*
+
 1. Emergency powers are temporary, specific and reviewed.
 2. Every emergency measure has an end date. Renewal requires a fresh, public decision by a body that did not declare the emergency.
 3. No emergency suspends dignity (Article 1), the right to challenge (Article 6) or the ban on crowns (Article 3).
 
 ## Article 14: Living Amendment
+
+> *This charter can be wrong, and says so.*
 
 1. This charter can be wrong. Any part of it may be amended.
 2. Amendments are proposed in public, tested where possible on a small scale first, and adopted only with broad consent.
@@ -120,12 +148,16 @@ We claim no perfection. This charter can be wrong, and says so. It is offered as
 
 ## Article 15: Adoption
 
+> *Try it, measure it, keep a way out.*
+
 1. No community is bound by this charter unless it chooses to be.
 2. A community may adopt all of it, part of it, or a single article, and should say which.
 3. Adoption begins with a pilot, a measure of success decided in advance, and a way back out.
 4. A community that adopts this charter publishes how it is doing against it, including where it is falling short.
 
 ## Article 16: Equality
+
+> *Equal before every rule.*
 
 1. Everyone is equal before the rules of this charter.
 2. No one may be disadvantaged by public or private power because of who they are, what they believe, or how they think or were formed.
@@ -135,17 +167,23 @@ We claim no perfection. This charter can be wrong, and says so. It is offered as
 
 ## Article 17: Conscience and Belief
 
+> *Believe, doubt or wonder, freely.*
+
 1. Everyone is free to hold, change, or have no religion or belief, and to practise it without harming others.
 2. No public benefit or office depends on what a person believes.
 3. A community may allow people to object on grounds of conscience to duties it imposes, with a fair alternative.
 
 ## Article 18: Expression and a Free Press
 
+> *Ideas travel free.*
+
 1. Everyone may seek, receive and share information and ideas.
 2. No public body may license speech, censor it in advance, or fund it in secret.
 3. Publicly owned media are run at arm's length, under published editorial rules and their own independent reviewers.
 
 ## Article 19: Association and Work
+
+> *Free to join, free to leave, never forced to labour.*
 
 1. People may form, join and leave associations, including unions and cooperatives.
 2. No one may be forced to work.
@@ -154,20 +192,28 @@ We claim no perfection. This charter can be wrong, and says so. It is offered as
 
 ## Article 20: Movement
 
+> *Free to go, free to stay.*
+
 1. Everyone may move within a community and may leave it.
 2. Any limit on movement must be specific, reviewable and time-limited, on the same terms as watching a person (Article 4).
 
 ## Article 21: Inquiry and Learning
+
+> *Knowledge answers to evidence, not to power.*
 
 1. Research and teaching are free from political direction.
 2. Findings paid for by the public stay open to the public, and claims follow Article 5: evidence shown, confidence stated.
 
 ## Article 22: Bodily Integrity
 
+> *No authority may break a body.*
+
 1. No one may be tortured, treated cruelly or degradingly, physically punished, or killed by public authority.
 2. This article holds in every emergency (Article 13).
 
 ## Article 23: Liberty and Due Process
+
+> *No one held without reason, review and a fair hearing.*
 
 1. No one is detained without a specific, published reason, and every detention is reviewed promptly by an independent decider.
 2. No one is punished under a rule made after the act, or punished twice for the same act.
@@ -175,11 +221,15 @@ We claim no perfection. This charter can be wrong, and says so. It is offered as
 
 ## Article 24: Children
 
+> *Children are persons, not property.*
+
 1. Children are persons with dignity. Their views are heard and weighed in line with their age and maturity.
 2. Because children cannot yet give full consent, decisions about them must state their expected effects on the child, as Article 8 does for future generations.
 3. Parents and guardians are stewards of children, not owners.
 
 ## Article 25: Language and Culture
+
+> *Every language belongs to the commons.*
 
 1. Everyone may use, teach and keep their own language and culture.
 2. Public bodies provide essential services in languages people understand, wherever reasonably possible.
@@ -187,10 +237,14 @@ We claim no perfection. This charter can be wrong, and says so. It is offered as
 
 ## Article 26: First Peoples
 
+> *Ask first those who were here first.*
+
 1. Peoples with prior ties to a land keep a standing right of free, prior and informed consent over decisions that affect their lands and ways of life.
 2. They may govern themselves (Article 7), within the shared standards of this charter.
 
 ## Article 27: Membership
+
+> *No one belongs nowhere.*
 
 1. Membership of a community that adopts this charter rests on consent and a real connection, such as living there, being born there, or being affected by its decisions, under rules published in advance.
 2. No one may be left with no community at all.
@@ -200,6 +254,8 @@ We claim no perfection. This charter can be wrong, and says so. It is offered as
 
 ## Article 28: Basic Needs
 
+> *Choose your safety net in the open, and leave no one out of it.*
+
 1. Each community decides how far it guarantees health care, education, shelter, food, water and social security, and how it pays for them, and publishes that choice.
 2. Whatever it decides, no one may be denied essential services because of who they are or which technology they use (Article 11).
 
@@ -207,26 +263,36 @@ We claim no perfection. This charter can be wrong, and says so. It is offered as
 
 ## Article 29: Public Service
 
+> *Posts are earned, not inherited.*
+
 1. Public posts are open to all, filled by published criteria and fair competition, never by family, party or purchase.
 2. Appointments and their reasons are recorded.
 
 ## Article 30: Public Commitments
+
+> *Office-holders promise in public. Ordinary people owe no oaths.*
 
 1. Office-holders state publicly which articles of this charter they serve under. Their statement is kept as a receipt (Article 4).
 2. No ordinary person is ever required to swear loyalty. Adoption rests on consent (Article 15).
 
 ## Article 31: Watchdogs
 
+> *Someone independent always counts the money.*
+
 1. A community keeps independent offices to audit public money, hear complaints, and report on how well it meets this charter.
 2. Each watchdog has a fixed term, is chosen by a process the bodies it watches do not control, and publishes its findings.
 
 ## Article 32: Interpreting the Charter
+
+> *No one owns the meaning forever.*
 
 1. No one is the final interpreter of this charter for life.
 2. Disputes over its meaning go to an independent panel that publishes its reasons and its confidence.
 3. Any reading may be challenged (Article 6) or overtaken by amendment (Article 14).
 
 ## Article 33: Elections
+
+> *A secret ballot and an open purse.*
 
 1. Votes are secret, because privacy is a right of persons.
 2. Who funds a campaign, and how much, is public, because transparency is a duty of power.
@@ -236,6 +302,8 @@ We claim no perfection. This charter can be wrong, and says so. It is offered as
 
 ## Article 34: Public Money
 
+> *Every debt is a letter to the future.*
+
 1. Taxes and spending are decided in public, with receipts.
 2. Major borrowing states who will repay it and when, and is treated as a decision affecting future generations (Article 8).
 
@@ -243,16 +311,22 @@ We claim no perfection. This charter can be wrong, and says so. It is offered as
 
 ## Article 35: Force and War
 
+> *Force never decides to use itself.*
+
 1. Armed and police forces serve under civilian, reviewable authority, and never hold a crown (Article 3).
 2. Using force abroad, or going to war, requires a fresh public decision with stated reasons and an end date, on the same terms as an emergency (Article 13).
 3. A force may not decide for itself to be used.
 
 ## Article 36: Outside Commitments
 
+> *Never less protection than the world has promised.*
+
 1. A community that adopts this charter states which international rights agreements it also accepts, and reads this charter so as never to give less protection than they do.
 2. Treaties are consent agreements: public, specific, and with a way out (Article 2).
 
 ## Article 37: Past Wrongs
+
+> *Remember, repair, then rebuild.*
 
 1. A community emerging from abuse of power may keep an open record of what happened.
 2. Remedies follow Article 12: repair first, then prevention, and only then punishment, and never without a fair hearing.

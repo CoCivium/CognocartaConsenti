@@ -2,6 +2,8 @@
 
 The Cognocarta Consenti (CC) is CoCivium's constitutional layer: a civic framework built on consent, stewardship, accountability, human dignity and the refusal of crowns. It is not a law and does not claim to replace any constitution, government or tradition. It offers principles and structures that communities, institutions and governments may adopt, adapt, test or reject.
 
+**How to read the Charter.** It works on three levels at once. Each article opens with one line meant to be remembered and repeated, the way the great charters of the past are remembered. Beneath it, the numbered clauses are the precise text, plain enough for a person to follow and exact enough for a machine to check. Where reasonable people differ, an *Options* paragraph sets out the choices. A fourth level is coming: links from each article to the philosophy and science behind it, so that any clause can be traced to its reasons, challenged, and improved.
+
 This book is a living edition. It grows in parts:
 
 - **Part I: The Charter.** The operative text: thirty-seven plain articles, each with a position and, where reasonable people differ, a menu of options.
