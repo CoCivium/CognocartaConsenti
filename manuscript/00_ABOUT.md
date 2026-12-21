@@ -4,9 +4,9 @@ The Cognocarta Consenti (CC) is CoCivium's constitutional layer: a civic framewo
 
 This book is a living edition. It grows in parts:
 
-- **Part I: The Charter.** The operative text: fifteen plain articles, each with a position and, where reasonable people differ, a menu of options.
+- **Part I: The Charter.** The operative text: thirty-seven plain articles, each with a position and, where reasonable people differ, a menu of options.
 - **Part II: Why each article is there** (coming). The philosophy beneath the Charter: CoTheoryAll, CoScendence, the Golden Braid, the Spiral, the Hybridity Gate. Kept separate so that a community can adopt the articles without adopting a worldview.
-- **Part III: Coverage map** (coming). Every topic the world's constitutions address, and the Charter's answer to each: a position, options, or a reasoned "left to you".
+- **Part III: Coverage map.** Every topic the world's constitutions address, and the Charter's answer to each: a position, options, or a reasoned "left to you".
 - **Part IV: A field guide for governments and authorities** (coming). Small pilots, ways back out, measures of success.
 - **Part V: Lines in the sand** (coming). Settings where the Charter does not properly apply, and why.
 - **Part VI: How governments get it backwards** (coming). Humour and lines to carry away about recurring mistakes of governance in general. No country, government, party or person is named.

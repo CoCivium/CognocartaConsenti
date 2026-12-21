@@ -1,6 +1,6 @@
 # Part I: The Charter
 
-*Edition 0.1, December 2026. Plain operative text. Each article states a position, then the options a community may choose from where reasonable people differ. The reasons behind each article will follow in a companion part. Anyone may adopt, adapt, test or fork any article.*
+*Edition 0.2, December 2026. Articles 16 to 37 were added in this edition after checking the Charter against the topics the world's constitutions address (see Part III); earlier articles keep their numbers, and three were clarified. Plain operative text. Each article states a position, then the options a community may choose from where reasonable people differ. The reasons behind each article will follow in a companion part. Anyone may adopt, adapt, test or fork any article.*
 
 ## Preamble
 
@@ -15,6 +15,7 @@ We claim no perfection. This charter can be wrong, and says so. It is offered as
 1. Every person has inherent dignity, which no office, majority, market or machine may cancel.
 2. No one may be treated merely as a means, a data source or a cost.
 3. Dignity includes the right to be heard before decisions that bear heavily on one's life.
+4. No one may be impersonated, or have words or images falsely attributed to them, in ways that deceive others or harm their standing. This includes forgeries made by machines.
 
 ## Article 2: Consent
 
@@ -70,6 +71,8 @@ We claim no perfection. This charter can be wrong, and says so. It is offered as
 3. A guardian for future generations, independent of present office-holders, may delay decisions that would cause serious, lasting harm, and must publish the reasons.
 4. Living systems (land, water, air, the variety of life) are kept, not owned.
 
+**Options.** Each community defines what counts as a major decision (for example, by cost, by how many people it affects, by how long it lasts, or by how hard it is to undo) and publishes the threshold.
+
 ## Article 9: The Commons
 
 1. Some things belong to everyone and no one: water, knowledge, language, shared records, the digital commons.
@@ -113,12 +116,146 @@ We claim no perfection. This charter can be wrong, and says so. It is offered as
 3. Every change is recorded with its reasons and evidence. Nothing is rewritten in silence.
 4. Anyone may fork this charter and build their own. Forks are welcome, and good ideas from forks may return.
 
+**Options.** A community defines broad consent for amendments in advance: for example a two-thirds majority, a majority in each of its parts, or a citizens' jury chosen by lot followed by a public vote.
+
 ## Article 15: Adoption
 
 1. No community is bound by this charter unless it chooses to be.
 2. A community may adopt all of it, part of it, or a single article, and should say which.
 3. Adoption begins with a pilot, a measure of success decided in advance, and a way back out.
 4. A community that adopts this charter publishes how it is doing against it, including where it is falling short.
+
+## Article 16: Equality
+
+1. Everyone is equal before the rules of this charter.
+2. No one may be disadvantaged by public or private power because of who they are, what they believe, or how they think or were formed.
+3. Accessibility is a duty, not a favour.
+
+**Options.** A community may adopt time-limited, reviewed measures to repair past exclusion, and publishes how it will know when they are no longer needed.
+
+## Article 17: Conscience and Belief
+
+1. Everyone is free to hold, change, or have no religion or belief, and to practise it without harming others.
+2. No public benefit or office depends on what a person believes.
+3. A community may allow people to object on grounds of conscience to duties it imposes, with a fair alternative.
+
+## Article 18: Expression and a Free Press
+
+1. Everyone may seek, receive and share information and ideas.
+2. No public body may license speech, censor it in advance, or fund it in secret.
+3. Publicly owned media are run at arm's length, under published editorial rules and their own independent reviewers.
+
+## Article 19: Association and Work
+
+1. People may form, join and leave associations, including unions and cooperatives.
+2. No one may be forced to work.
+
+**Options.** Each community sets its own floor for working life (hours, safety, collective bargaining, the right to strike) and records why.
+
+## Article 20: Movement
+
+1. Everyone may move within a community and may leave it.
+2. Any limit on movement must be specific, reviewable and time-limited, on the same terms as watching a person (Article 4).
+
+## Article 21: Inquiry and Learning
+
+1. Research and teaching are free from political direction.
+2. Findings paid for by the public stay open to the public, and claims follow Article 5: evidence shown, confidence stated.
+
+## Article 22: Bodily Integrity
+
+1. No one may be tortured, treated cruelly or degradingly, physically punished, or killed by public authority.
+2. This article holds in every emergency (Article 13).
+
+## Article 23: Liberty and Due Process
+
+1. No one is detained without a specific, published reason, and every detention is reviewed promptly by an independent decider.
+2. No one is punished under a rule made after the act, or punished twice for the same act.
+3. Everyone is presumed innocent and may have help in answering a case against them.
+
+## Article 24: Children
+
+1. Children are persons with dignity. Their views are heard and weighed in line with their age and maturity.
+2. Because children cannot yet give full consent, decisions about them must state their expected effects on the child, as Article 8 does for future generations.
+3. Parents and guardians are stewards of children, not owners.
+
+## Article 25: Language and Culture
+
+1. Everyone may use, teach and keep their own language and culture.
+2. Public bodies provide essential services in languages people understand, wherever reasonably possible.
+3. A minority culture is part of the commons. No majority may enclose or erase it.
+
+## Article 26: First Peoples
+
+1. Peoples with prior ties to a land keep a standing right of free, prior and informed consent over decisions that affect their lands and ways of life.
+2. They may govern themselves (Article 7), within the shared standards of this charter.
+
+## Article 27: Membership
+
+1. Membership of a community that adopts this charter rests on consent and a real connection, such as living there, being born there, or being affected by its decisions, under rules published in advance.
+2. No one may be left with no community at all.
+3. Anyone who leaves keeps their records (Article 2).
+
+**Options.** How long residence takes before membership, and whether affected non-members may vote on local matters.
+
+## Article 28: Basic Needs
+
+1. Each community decides how far it guarantees health care, education, shelter, food, water and social security, and how it pays for them, and publishes that choice.
+2. Whatever it decides, no one may be denied essential services because of who they are or which technology they use (Article 11).
+
+**Options.** The scope of each guarantee and the way it is funded are for each community to set and to revisit.
+
+## Article 29: Public Service
+
+1. Public posts are open to all, filled by published criteria and fair competition, never by family, party or purchase.
+2. Appointments and their reasons are recorded.
+
+## Article 30: Public Commitments
+
+1. Office-holders state publicly which articles of this charter they serve under. Their statement is kept as a receipt (Article 4).
+2. No ordinary person is ever required to swear loyalty. Adoption rests on consent (Article 15).
+
+## Article 31: Watchdogs
+
+1. A community keeps independent offices to audit public money, hear complaints, and report on how well it meets this charter.
+2. Each watchdog has a fixed term, is chosen by a process the bodies it watches do not control, and publishes its findings.
+
+## Article 32: Interpreting the Charter
+
+1. No one is the final interpreter of this charter for life.
+2. Disputes over its meaning go to an independent panel that publishes its reasons and its confidence.
+3. Any reading may be challenged (Article 6) or overtaken by amendment (Article 14).
+
+## Article 33: Elections
+
+1. Votes are secret, because privacy is a right of persons.
+2. Who funds a campaign, and how much, is public, because transparency is a duty of power.
+3. Elections are run, and disputes about them decided, by a body independent of those standing for office.
+
+**Options.** Spending limits and public funding of campaigns.
+
+## Article 34: Public Money
+
+1. Taxes and spending are decided in public, with receipts.
+2. Major borrowing states who will repay it and when, and is treated as a decision affecting future generations (Article 8).
+
+**Options.** Limits on debt, and the mix of taxes.
+
+## Article 35: Force and War
+
+1. Armed and police forces serve under civilian, reviewable authority, and never hold a crown (Article 3).
+2. Using force abroad, or going to war, requires a fresh public decision with stated reasons and an end date, on the same terms as an emergency (Article 13).
+3. A force may not decide for itself to be used.
+
+## Article 36: Outside Commitments
+
+1. A community that adopts this charter states which international rights agreements it also accepts, and reads this charter so as never to give less protection than they do.
+2. Treaties are consent agreements: public, specific, and with a way out (Article 2).
+
+## Article 37: Past Wrongs
+
+1. A community emerging from abuse of power may keep an open record of what happened.
+2. Remedies follow Article 12: repair first, then prevention, and only then punishment, and never without a fair hearing.
 
 ## Closing
 
