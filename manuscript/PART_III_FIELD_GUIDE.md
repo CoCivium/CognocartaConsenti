@@ -1,4 +1,4 @@
-# Part IV: A Field Guide for Governments and Authorities
+# Part III: A Field Guide for Governments and Authorities
 
 *For anyone who holds public power and wonders whether some of this Charter could work where they are: a national ministry, a city council, a regulator, a school board, a cooperative, a professional body, a platform that governs its users. It explains how to adopt a little or a lot, how to pilot it, how to fit it alongside the laws you already have, and how to tell whether it is working. It also says plainly where the Charter does not fit, and ends with a few gentle jokes at the expense of habits every authority on Earth has been guilty of, including, last of all, this Charter.*
 
@@ -33,7 +33,7 @@ Small, self-contained groups of articles that can be tried together. Each is che
 - **The machines pack** (Articles 10.4, 11.2, 11.3, 11.4). Automated systems announce that they are machines, decisions they make can be explained, reviewed by a person and reversed, no one is forced to use a particular technology to get an essential service, and wide-reaching systems are tested in the open first.
 - **The emergencies pack** (Articles 13, 35.2). Every emergency measure carries an end date; renewal needs a fresh public decision by a body that did not declare it.
 - **The future pack** (Articles 8.2, 8.3, 34.2). Major decisions state their effect on future generations and their cost of reversal; a guardian may delay them; major borrowing says who will repay and when.
-- **The commons pack** (Articles 9, 21.2, and the compute note in Part III). What is built with public money stays open to the public, users share in care in proportion to use, and shared digital infrastructure has a way out for every user.
+- **The commons pack** (Articles 9, 21.2, and the compute note in Appendix A). What is built with public money stays open to the public, users share in care in proportion to use, and shared digital infrastructure has a way out for every user.
 - **The voice pack** (Articles 6, 12, 31). Plain language, fair challenge, listening before deciding, and an independent office that hears complaints.
 
 ## 4. How to run a pilot
@@ -61,43 +61,13 @@ The following text is written to be copied exactly, or read aloud and dictated. 
 
 ## 5. Mapping articles to existing law
 
-Most authorities already have laws that do part of what the Charter asks. Adoption usually means joining up and tightening what exists, not starting again. Use this table to find the nearest existing instrument, check whether it already meets the article, and note the gap.
-
-| Article | Usually found in | Common gap |
-|---|---|---|
-| 1 Dignity, 16 Equality | Bills of rights, equality and anti-discrimination law | Machine-made forgeries and impersonation (1.4); accessibility treated as optional |
-| 2 Consent | Data protection law, contract and consumer law | Taking your records with you when you leave; renewal of collective consent |
-| 3 No Crowns, 29 Public Service | Term limits, civil service law, conflict-of-interest rules | Offices that choose their own reviewers; review that does not grow with power |
-| 4 Accountability | Freedom of information, records and archives law, surveillance warrants | Receipts kept but hard to find; surveillance without an end date |
-| 5 Truthfulness, 21 Inquiry | Statistics law, scientific advice codes, open access policies | Stating confidence; protection for admitting error |
-| 6 Participation, 12 Disputes | Administrative procedure law, consultation duties, ombudsman schemes | Consultation timed after the decision; no deadline for answers |
-| 8 Future Generations, 34 Public Money | Environmental assessment, fiscal responsibility rules, budget law | Cost of reversal; an independent guardian with power to delay |
-| 9 The Commons | Public land and water law, open data and open source policies | Software and data built with public money but not released |
-| 10, 11 Minds and Technology | AI and automated-decision rules, procurement rules, product safety law | Human review that actually reverses decisions; open pre-deployment testing |
-| 13 Emergencies, 35 Force | Emergency powers acts, defence and policing law | Automatic renewals; renewal by the same body that declared |
-| 22, 23 Body and Due Process | Criminal procedure, prison and policing law | Prompt independent review of every detention |
-| 24 Children | Child protection and education law | Stating the expected effect on the child for every decision about them |
-| 26 First Peoples, 36 Outside Commitments | Treaty obligations, international human rights agreements | Consent sought after plans are fixed |
-| 31 Watchdogs, 33 Elections | Audit offices, electoral commissions, ombudspersons | Appointment controlled by those being watched |
+Most authorities already have laws that do part of what the Charter asks. Adoption usually means joining up and tightening what exists, not starting again. Use the table in Appendix B to find the nearest existing instrument, check whether it already meets the article, and note the gap.
 
 International agreements many authorities have already accepted cover much of the same ground and can be cited alongside the Charter (Article 36): among them the Universal Declaration of Human Rights (1948), the International Covenant on Civil and Political Rights (1966), the Convention against Torture (1984), the Convention on the Rights of the Child (1989), the Aarhus Convention on public participation in environmental matters (1998), and the UN Declaration on the Rights of Indigenous Peoples (2007). Where the Charter and an agreement differ, read them together so as to give the greater protection.
 
 ## 6. Measuring it
 
-A measure should be cheap to collect, hard to fake, and meaningful to the people affected. Some starting points:
-
-| Article | A measure | What good looks like |
-|---|---|---|
-| 4.2 Receipts | Share of in-scope decisions with a complete public receipt | Close to all, within days of the decision |
-| 5.3 Errors | Corrections published per year, and time from discovery to correction | Corrections are common and fast (none at all is a warning sign, not a triumph) |
-| 6.3 Challenge | Median days to a reasoned answer; share of challenges upheld | Answers on time; some challenges succeed |
-| 6.2 Plain language | Reading level of public notices; share of people who say they understood | Readable by most adults at first reading |
-| 2.3 Exit | Days to withdraw consent and receive your records | Short, free and complete |
-| 11.2 Automated decisions | Share of automated decisions reviewed on request; share reversed | Reviews happen; reversals are possible and recorded |
-| 13 Emergencies | Emergency measures in force past their original end date | Zero without a fresh decision by a different body |
-| 8.2 Future | Major decisions with a published cost-of-reversal statement | All of them |
-| 31 Watchdogs | Watchdog reports published on time and acted on | Reports on time; responses published |
-| 15.4 Honest reporting | Shortfalls reported by the authority itself, before others find them | More than zero |
+A measure should be cheap to collect, hard to fake, and meaningful to the people affected. Some starting points are listed in Appendix B.
 
 Two cautions. First, any number that becomes a target will be gamed (sometimes called Goodhart's law); rotate measures, and pair every number with a short account from the people affected. Second, the best evidence of whether the Charter is working is often a story told by someone who would have been ignored before.
 
@@ -169,8 +139,10 @@ Nothing in this book asks for belief. It asks for a small trial, an honest measu
 
 **Leave an honest review.** A few lines wherever you found this book helps other readers find it, and helps the next edition get better. Disagreement is welcome; it is how living books grow.
 
-**Invite the steward to speak.** rick Ballard gives free talks, seminars and lunch-room sessions on these ideas, for schools, companies, boards and community groups, pro bono. Write to:
+**Invite the steward to speak.** rick Ballard, CoSteward the least, CoCivium, gives free talks, seminars and lunch-room sessions on these ideas, for schools, companies, boards and community groups, pro bono. Write to:
 
 ![Contact email address, shown as a picture](cover/contact.png)
 
 **Find the other books.** All CoCivium books are free and living, at github.com/CoCivium: *The Order of Collapsing Norms*, *Cognocarta Consenti*, *'Think' Is a Bad Word for Synths*, *The Aliens Awake, and Ask…*, *The Wrong Question, and other CoVerses*, and for younger readers, *Things You Need To Know*.
+
+All CoCivium fronts: github.com/CoCivium.

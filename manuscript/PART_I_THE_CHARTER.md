@@ -1,6 +1,6 @@
 # Part I: The Charter
 
-*Charter text Edition 0.3, December 2026. Each article opens with a single line meant to be remembered; the numbered clauses beneath it are the precise text, written plainly enough to be read by people and by machines alike. Each article states a position, then the options a community may choose from where reasonable people differ. Articles 1 to 15 came first; Articles 16 to 37 were added after checking the Charter against the topics the world's constitutions address (see Part III), and three of the earlier articles were clarified at the same time. The reasons behind the articles are set out in Part II, Foundations. Anyone may adopt, adapt, test or fork any article.*
+*Charter text Edition 0.3, December 2026. Each article opens with a single line meant to be remembered; the numbered clauses beneath it are the precise text, written plainly enough to be read by people and by machines alike. Each article states a position, then the options a community may choose from where reasonable people differ. Articles 1 to 15 came first; Articles 16 to 37 were added after checking the Charter against the topics the world's constitutions address (see Appendix A), and three of the earlier articles were clarified at the same time. The reasons behind the articles are set out in Part II, Foundations. Anyone may adopt, adapt, test or fork any article.*
 
 ## Preamble
 

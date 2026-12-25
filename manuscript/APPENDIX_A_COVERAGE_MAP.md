@@ -1,6 +1,6 @@
-# Part III: Coverage Map
+# Appendix A. Coverage Map
 
-*How completely does this charter cover what constitutions cover? This part answers that question in the open, so anyone can check.*
+*How completely does this charter cover what constitutions cover? This appendix answers that question in the open, so anyone can check.*
 
 ## How the map was made
 

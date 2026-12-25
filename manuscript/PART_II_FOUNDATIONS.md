@@ -78,7 +78,7 @@ This is not a claim that machines have feelings. It is a claim that the question
 
 **In plain words.** Some things cannot rightly be owned by anyone: power over other people, the living world, language, shared knowledge. They can only be held in trust and handed on. A steward may use what they hold, and may be well rewarded for caring for it, but may not enclose it, run it down, or pass on its costs to people who had no say. The same idea runs through the Charter's treatment of office ("Power is lent, never owned"), of children (parents are stewards, not owners), and of the future (those not yet born have no vote unless we keep one for them). It does not abolish private property; it marks where ownership stops.
 
-**What it holds up.** Articles 3 (No Crowns), 8 (Stewardship and Future Generations), 9 (The Commons), 24.3 (parents as stewards), 25.3 (minority cultures as commons) and 34.2 (debt as a decision about the future). See also the coverage note on compute in Part III.
+**What it holds up.** Articles 3 (No Crowns), 8 (Stewardship and Future Generations), 9 (The Commons), 24.3 (parents as stewards), 25.3 (minority cultures as commons) and 34.2 (debt as a decision about the future). See also the coverage note on compute in Appendix A.
 
 **Further reading.**
 
@@ -131,7 +131,7 @@ This is not a claim that machines have feelings. It is a claim that the question
 
 **In plain words.** Good institutions are grown, not announced. Instead of imposing a complete design from above and defending it against the evidence, the Charter asks for small trials with a measure of success chosen in advance, open reports of what happened (including failures), and changes that follow the results. Forks are welcome because a rival version tried somewhere else is the cheapest experiment there is. This applies to the Charter itself: it expects to be amended, and logs every change.
 
-**What it holds up.** Articles 5 (evidence and confidence), 14 (Living Amendment and forks), 15 (pilots, measures set in advance, public reporting of shortfalls) and 21 (Inquiry). See also Part IV, the field guide.
+**What it holds up.** Articles 5 (evidence and confidence), 14 (Living Amendment and forks), 15 (pilots, measures set in advance, public reporting of shortfalls) and 21 (Inquiry). See also Part III, the field guide.
 
 **Further reading.**
 

@@ -3,11 +3,13 @@ repo = pathlib.Path(sys.argv[1] if len(sys.argv) > 1 else ".")
 m = repo / "manuscript"
 ROMAN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X"]
 key = lambda n: ROMAN.index(n.split("_")[1]) if n.split("_")[1] in ROMAN else 99
-order = ["00_ABOUT.md"] + sorted((p.name for p in m.glob("PART_*.md")), key=key)
+# Foreword, then the Parts in Roman order, then the appendices in letter order.
+order = (["00_FOREWORD.md"] + sorted((p.name for p in m.glob("PART_*.md")), key=key)
+         + sorted(p.name for p in m.glob("APPENDIX_*.md")))
 meta = """---
 title: "Cognocarta Consenti"
 subtitle: "A living civic framework of consent, stewardship and no crowns"
-author: "CoCivium"
+author: "rick Ballard, CoSteward the least, CoCivium"
 lang: en
 rights: "Free living edition. Source and history: github.com/CoCivium/CognocartaConsenti"
 cover-image: cover/cover.jpg
