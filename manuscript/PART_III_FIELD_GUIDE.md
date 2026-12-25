@@ -59,6 +59,18 @@ The following text is written to be copied exactly, or read aloud and dictated. 
 > 6. This adoption ends on [end date] unless renewed by a fresh public decision of [body other than the steward].
 > 7. Reports on this adoption, including shortfalls, are published at [place].
 
+### A pilot, as it might go
+
+*An invented example, to show the steps working together. No real place, office or person is meant.*
+
+A small town's permits office tries the receipts pack for twelve months. Its steward is the deputy clerk, with an end date of her own; its reviewer is the regional ombudsman, whom the office does not choose. Before it starts, the office publishes its measure: by the end of the year, nine in ten permit decisions carry a complete public receipt within five working days, and the median challenge gets a reasoned answer within thirty days. The baseline is honest and unflattering. Fewer than half of past decisions can be traced at all, and nobody knows how long challenges take, because nobody counted.
+
+The first quarter goes badly, in a useful way. Receipts are complete but late, because they are written up afterwards from memory. The office changes the form so that the receipt is filled in as the decision is made, and publishes the change and the reason (Article 14.3).
+
+In the sixth month, a man who has asked three times for a ramp at his front door reads his receipt and sees, for the first time, the rule he was refused under. It is a rule about porches. He challenges it. The answer comes in nineteen days: the challenge is upheld, and the office finds eleven other refusals made under the same misread rule. No measure on the list was built to catch that. It came to light because a receipt let someone who had been ignored point at the line that was wrong.
+
+At twelve months the numbers are close to target, and the ombudsman's report names two failures alongside the gains. The town decides, in public, to keep the pilot running and extend it to a second office, and records why. That is a loop that came home: it closes with a report, not a press release.
+
 ## 5. Mapping articles to existing law
 
 Most authorities already have laws that do part of what the Charter asks. Adoption usually means joining up and tightening what exists, not starting again. Use the table in Appendix B to find the nearest existing instrument, check whether it already meets the article, and note the gap.
@@ -70,6 +82,10 @@ International agreements many authorities have already accepted cover much of th
 A measure should be cheap to collect, hard to fake, and meaningful to the people affected. Some starting points are listed in Appendix B.
 
 Two cautions. First, any number that becomes a target will be gamed (sometimes called Goodhart's law); rotate measures, and pair every number with a short account from the people affected. Second, the best evidence of whether the Charter is working is often a story told by someone who would have been ignored before.
+
+In practice, keep two records side by side: the numbers, and a short log of accounts from the people affected, gathered the same way each time and published with the numbers. When the two disagree, do not let either win by default; ask why. A fast median answer time alongside angry accounts usually means that answers are quick and empty. Warm accounts alongside poor numbers may mean that the measure is counting the wrong thing. In the invented pilot above, the measure was nearly met, but the finding that mattered came from one man's account of one ramp.
+
+This pairing is itself a guess, and it can fail (Appendix F, CS-25). If, over the years, cheap and hard-to-fake measures turn out right more often than the stories wherever the two disagree, this advice should change, and the change should be logged.
 
 ## 7. Lines in the sand
 

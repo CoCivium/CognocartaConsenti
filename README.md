@@ -16,4 +16,4 @@ Anyone may fork the CC and write their own. Forks are welcome; open an issue to 
 
 ## Disclosure
 
-The Charter draws on CoCivium's earlier work and a June 2026 research draft from public sources. It is AI-assisted (Claude, ChatGPT) under the direction of CoCivium's stewards.
+The Charter draws on CoCivium's earlier work and a June 2026 research draft from public sources. It is AI-assisted under the direction of CoCivium's stewards: Claude leads the drafting; CoCivium's earlier work, which it draws on, was written with several AI systems, ChatGPT among them. Appendix D of the book says who did what, and what is still only invited.
