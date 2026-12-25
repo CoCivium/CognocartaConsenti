@@ -18,7 +18,7 @@ jobs:
       - name: Assemble and build
         run: |
           python3 tools/build.py .
-          pandoc -f markdown-implicit_figures _book.md -o Cognocarta-Consenti.epub --toc --toc-depth=2 --split-level=2 --resource-path=.
+          pandoc -f markdown-implicit_figures _book.md -o Cognocarta-Consenti.epub --toc --toc-depth=2 --split-level=2 --css=tools/cobook.css --lua-filter=tools/cobook.lua --resource-path=.
           sha256sum Cognocarta-Consenti.epub | tee Cognocarta-Consenti.epub.sha256
       - name: Validate with EPUBCheck (W3C)
         run: |
