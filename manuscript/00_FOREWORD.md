@@ -4,7 +4,7 @@ Most constitutions were written for a world of humans only, and meant to be obey
 
 The Cognocarta Consenti (CC) is CoCivium's constitutional layer: a civic framework built on consent, stewardship, accountability, human dignity and the refusal of crowns. It is not a law and does not claim to replace any constitution, government or tradition. It offers principles and structures that communities, institutions and governments may adopt, adapt, test or reject.
 
-*Edition 0.7 of this living book, Christmas 2026 (Charter text: edition 0.3). Written with AI help; read and edited by its human steward, and checked by AI reviewers; readers' corrections are welcome.*
+*Edition 0.7 of this living book, Christmas 2026 (Charter text: edition 0.3). Written with AI help; read and edited by its human steward, and checked by AI reviewers; readers' corrections are welcome. Licensed CC BY-SA 4.0.*
 
 ## Credits
 

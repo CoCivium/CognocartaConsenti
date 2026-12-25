@@ -11,7 +11,7 @@ title: "Cognocarta Consenti"
 subtitle: "A living civic framework of consent, stewardship and no crowns"
 author: "rick Ballard, CoSteward the least, CoCivium"
 lang: en
-rights: "Free living edition. Source and history: github.com/CoCivium/CognocartaConsenti"
+rights: "Free living edition, CC BY-SA 4.0. Source and history: github.com/CoCivium/CognocartaConsenti"
 cover-image: cover/cover.jpg
 ---
 
