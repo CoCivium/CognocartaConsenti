@@ -164,3 +164,13 @@ Where these conditions are present, the honest course is usually smaller, not la
 Nothing in this book asks for belief. It asks for a small trial, an honest measure and a public record, and it asks to be dropped where it does not help. If one article, tried somewhere small, leaves one office more answerable and one person better heard, the Charter has earned its next edition. If not, say so in public, and we will log what you found.
 
 > *Power is lent, never owned.*
+
+# If this book gave you something
+
+**Leave an honest review.** A few lines wherever you found this book helps other readers find it, and helps the next edition get better. Disagreement is welcome; it is how living books grow.
+
+**Invite the steward to speak.** rick Ballard gives free talks, seminars and lunch-room sessions on these ideas, for schools, companies, boards and community groups, pro bono. Write to:
+
+![Contact email address, shown as a picture](cover/contact.png)
+
+**Find the other books.** All CoCivium books are free and living, at github.com/CoCivium: *The Order of Collapsing Norms*, *Cognocarta Consenti*, *'Think' Is a Bad Word for Synths*, *The Aliens Awake, and Ask…*, *The Wrong Question, and other CoVerses*, and for younger readers, *Things You Need To Know*.
