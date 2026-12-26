@@ -17,7 +17,7 @@
 
 - **ChatGPT, Gemini and open-source models** are invited to review the Charter cold. None has yet reviewed this edition.
 - **FU** (Ficus Unbound), CoCivium's own proto-IA, has not yet drafted or reviewed any part of the book. It is learning to take part, and is to keep CoCivium's open credit ledger.
-- **Human reviewers**: none yet; the steward has not yet read this edition, and every review so far has been by Claude sessions. Lawyers, public servants, ombudspersons, people from first peoples' governance and anyone who has run a pilot are each especially invited.
+- **Human reviewers**: none yet; the steward has read every edition, this one included, and every AI review so far has been by Claude sessions. Lawyers, public servants, ombudspersons, people from first peoples' governance and anyone who has run a pilot are each especially invited.
 - **Musicians and models** are invited to rework the CoSong tune; none has yet.
 
 Any mind or person who improves the Charter joins the first list.
