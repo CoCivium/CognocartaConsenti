@@ -1,5 +1,7 @@
 # Part III: A Field Guide for Governments and Authorities
 
+*Skip if…* you hold no public power and advise no one who does. Section 1 and "A last word" are short and worth reading anyway.
+
 *For anyone who holds public power and wonders whether some of this Charter could work where they are: a national ministry, a city council, a regulator, a school board, a cooperative, a professional body, a platform that governs its users. It explains how to adopt a little or a lot, how to pilot it, how to fit it alongside the laws you already have, and how to tell whether it is working. It also says plainly where the Charter does not fit, and ends with a few gentle jokes at the expense of habits every authority on Earth has been guilty of, including, last of all, this Charter.*
 
 > *Pilot before you promise.*
@@ -30,7 +32,7 @@ Move up a level only when the level below has been measured and reported. Move d
 Small, self-contained groups of articles that can be tried together. Each is cheap to begin and easy to measure.
 
 - **The receipts pack** (Articles 4.2, 5.2, 6.3). Every decision in scope gets a public receipt: who decided, on what evidence, by what rule, with what result, and how sure they were. Anyone may challenge it and gets a timely, reasoned answer. *Lowest cost, fastest results; a good first pilot almost anywhere.*
-- **The machines pack** (Articles 10.4, 11.2, 11.3, 11.4). Automated systems announce that they are machines, decisions they make can be explained, reviewed by a person and reversed, no one is forced to use a particular technology to get an essential service, and wide-reaching systems are tested in the open first.
+- **The machines pack** (Articles 10.4, 11.2, 11.3, 11.4). Automated systems announce that they are machines. Decisions they make can be explained, reviewed by a person and reversed. No one is forced to use a particular technology to get an essential service. Wide-reaching systems are tested in the open first.
 - **The emergencies pack** (Articles 13, 35.2). Every emergency measure carries an end date; renewal needs a fresh public decision by a body that did not declare it.
 - **The future pack** (Articles 8.2, 8.3, 34.2). Major decisions state their effect on future generations and their cost of reversal; a guardian may delay them; major borrowing says who will repay and when.
 - **The commons pack** (Articles 9, 21.2, and the compute note in Appendix A). What is built with public money stays open to the public, users share in care in proportion to use, and shared digital infrastructure has a way out for every user.
@@ -63,7 +65,7 @@ The following text is written to be copied exactly, or read aloud and dictated. 
 
 *An invented example, to show the steps working together. No real place, office or person is meant.*
 
-A small town's permits office tries the receipts pack for twelve months. Its steward is the deputy clerk, with an end date of her own; its reviewer is the regional ombudsman, whom the office does not choose. Before it starts, the office publishes its measure: by the end of the year, nine in ten permit decisions carry a complete public receipt within five working days, and the median challenge gets a reasoned answer within thirty days. The baseline is honest and unflattering. Fewer than half of past decisions can be traced at all, and nobody knows how long challenges take, because nobody counted.
+A small town's permits office tries the receipts pack for twelve months. Its steward is the deputy clerk, with an end date of her own; its reviewer is the regional ombudsman, whom the office does not choose. Before it starts, the office publishes its measure. By the end of the year, nine in ten permit decisions should carry a complete public receipt within five working days. The median challenge should get a reasoned answer within thirty days. The baseline is honest and unflattering. Fewer than half of past decisions can be traced at all, and nobody knows how long challenges take, because nobody counted.
 
 The first quarter goes badly, in a useful way. Receipts are complete but late, because they are written up afterwards from memory. The office changes the form so that the receipt is filled in as the decision is made, and publishes the change and the reason (Article 14.3).
 
@@ -75,7 +77,7 @@ At twelve months the numbers are close to target, and the ombudsman's report nam
 
 Most authorities already have laws that do part of what the Charter asks. Adoption usually means joining up and tightening what exists, not starting again. Use the table in Appendix B to find the nearest existing instrument, check whether it already meets the article, and note the gap.
 
-International agreements many authorities have already accepted cover much of the same ground and can be cited alongside the Charter (Article 36): among them the Universal Declaration of Human Rights (1948), the International Covenant on Civil and Political Rights (1966), the Convention against Torture (1984), the Convention on the Rights of the Child (1989), the Aarhus Convention on public participation in environmental matters (1998), and the UN Declaration on the Rights of Indigenous Peoples (2007). Where the Charter and an agreement differ, read them together so as to give the greater protection.
+International agreements many authorities have already accepted cover much of the same ground and can be cited alongside the Charter (Article 36). Among them are the Universal Declaration of Human Rights (1948), the International Covenant on Civil and Political Rights (1966), the Convention against Torture (1984), the Convention on the Rights of the Child (1989), the Aarhus Convention on public participation in environmental matters (1998), and the UN Declaration on the Rights of Indigenous Peoples (2007). Where the Charter and an agreement differ, read them together so as to give the greater protection.
 
 ## 6. Measuring it
 
@@ -87,7 +89,23 @@ In practice, keep two records side by side: the numbers, and a short log of acco
 
 This pairing is itself a guess, and it can fail (Appendix F, CS-25). If, over the years, cheap and hard-to-fake measures turn out right more often than the stories wherever the two disagree, this advice should change, and the change should be logged.
 
-## 7. Lines in the sand
+## 7. Receipts for machines, and memory you can correct
+
+Article 4.2 asks that public decisions leave receipts: who decided, on what evidence, by what rule, with what result. Article 11 asks that automated decisions can be explained, reviewed by a person and reversed. More and more decisions now pass through AI systems. A CoCivium white paper, *Correctable memory and receipts* (WP06), carries the receipt idea over to them. It is a first draft (0.1, 26 December 2026), drafted by Claude from the steward's ideas, and not yet reviewed outside the project. In plain words, it makes three commitments.
+
+1. **Memory you own, in plain files.** What an AI system remembers about a person lives with that person. It is kept as ordinary text files they can open, correct, copy, delete or take elsewhere. No vendor account is needed to see it.
+2. **A receipt for every AI action.** Each action that matters leaves a record: which model and version, what went in (or a fingerprint of it), what came out, and when. It records whether consent was in place and whether a person approved. It also links to the previous receipt, so that gaps and edits show.
+3. **A list of assumptions anyone may copy and change.** Every system rests on assumptions. List them in public, each with a label, a way to be proved wrong, a date and a status. Anyone who disagrees can copy the list, change an assumption and run their own version.
+
+Together they make one loop. Memory feeds an action, and the action leaves a receipt. The receipt shows which memory and which assumption drove the action. If either was wrong, the person corrects the file or changes the assumption, and the correction leaves a receipt too.
+
+The paper is careful about limits. [EST] Rights to see, correct and move personal data already exist in law, for example in the EU's General Data Protection Regulation (Articles 15, 16 and 20). The design aims to make those rights the easy path, not a legal request. [INT] Plain-file memory fixes what a system stores and looks up. It cannot remove what a model absorbed in training. A chain of receipts shows tampering only if its latest link is kept somewhere the operator cannot rewrite, and CoCivium's own receipts are not yet anchored or signed.
+
+[HYP] The paper's first test: people using plain-file memory find and correct a planted false fact faster, and more completely, than people using a typical vendor's memory screen. It fails if there is no difference, or a worse result. No one has run it yet. This book will look again at every edition, and by the end of 2028 at the latest.
+
+For a pilot: if an authority uses AI in a decision, ask for the receipt, and for the person's right to see and correct what the system holds about them. Start with the receipts pack (section 3), and add one line to its measure: the share of AI-assisted decisions that carry a complete receipt.
+
+## 8. Lines in the sand
 
 > *A charter of consent cannot be imposed.*
 
@@ -96,7 +114,7 @@ The Charter is offered to everyone, but it does not fit everywhere. Saying so is
 1. **Where it would be imposed.** A charter built on consent cannot honestly be forced on a community by an outside power, a conqueror or a donor's condition. If adoption is not freely chosen by those it governs, it is not adoption. *Not here: offer it, and wait to be asked.*
 2. **Where people cannot safely speak.** If disagreeing with authority puts a person, or their family, in danger, the Charter's tools of challenge and participation become traps that identify dissenters. Do not open a comment box where commenting is punished. *Not yet: protection of speech comes first.*
 3. **Where nothing can be reviewed and nothing may be built to review it.** The Charter assumes that somewhere, someone independent can look. Where every check is controlled by the power being checked, and no independent office may be created, receipts and watchdogs become theatre. *Not here: the Charter would lend respectability to what it exists to prevent.*
-4. **Where the floor is being broken.** Where people are tortured, killed by public authority, or held without review (Articles 1, 3 and 22, with the detention safeguards of Article 23), adopting the Charter's procedural articles would be a decoration on a wound. *Not under the name: the floor comes first.*
+4. **Where the floor is being broken.** Some places torture people, kill them by public authority, or hold them without review (Articles 1, 3 and 22, with the detention safeguards of Article 23). There, adopting the Charter's procedural articles would be a decoration on a wound. *Not under the name: the floor comes first.*
 5. **Where survival is the only task.** In the first hours of a disaster, in active armed conflict, or where basic services have collapsed, the priority is keeping people alive. The Charter's own emergency article applies, and its end dates matter; but asking for receipts from a rescue team is not the point. *Later: return as soon as the emergency is honestly over, and remember Article 13.*
 6. **Where people have their own working order and have not asked.** Communities with long-standing, consensual ways of governing themselves, including many first peoples, do not need a charter brought to them. *Only if invited, and on their terms (Article 26).*
 7. **Where it would be used as a mask.** If an authority wants the Charter's name for its reputation while ignoring its articles, the most useful thing the Charter can do is decline to be used. Any reader may compare what an authority says it adopted with what it does, and say so in public.
@@ -104,7 +122,7 @@ The Charter is offered to everyone, but it does not fit everywhere. Saying so is
 
 Where these conditions are present, the honest course is usually smaller, not larger: one article, chosen with the people affected, and carefully protected. Or nothing yet, with the door left open.
 
-## 8. Common ways to get it backwards
+## 9. Common ways to get it backwards
 
 *A light-hearted guide to habits that every authority, everywhere, has fallen into at some point. It names no one, because no one needs naming: if you have dealt with any public body, anywhere, you will recognise some of these. The people who work inside these systems usually recognise them first, laugh hardest, and are seldom the ones allowed to fix them. This section is for them.*
 

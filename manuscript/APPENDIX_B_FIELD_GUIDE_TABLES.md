@@ -1,5 +1,7 @@
 # Appendix B. Field guide tables
 
+*Skip if…* you are not mapping articles to law or choosing measures.
+
 These two tables belong to the field guide (Part III), sections 5 and 6.
 
 ## Mapping articles to existing law

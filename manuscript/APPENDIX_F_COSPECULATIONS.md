@@ -1,5 +1,7 @@
 # Appendix F. CoSpeculations
 
+*Skip if…* you want only what the evidence shows; these are labelled guesses.
+
 These are this book's boldest guesses, each labelled and each with a way to fail. A hook may intrigue; it may never mislead. Where a card and an article seem to disagree, the article governs (Article 14).
 
 They are cards on CoCivium's shared list of **CoSpeculations** (CS-01 onward), which CoCivium's other living books also draw on. Two labels are used here. **[HYP]** is a hypothesis with a stated test. **[INT]** is an interpretation or reading, never counted as evidence. No hook is ever presented as established. A [HYP] card lapses, counting for nothing, at the end of 2031 unless it has been tested or given a new date; [INT] cards are reread at every living edition. None of this changes any article: the Charter's text stands on its own.
@@ -20,7 +22,7 @@ Any number that becomes a target will be gamed, so pair every measure with an ac
 
 ## Cited from other books
 
-**CS-28 · Things won tend to get lost again; things asked get asked again. [INT]** (home: *Godspawn*, by A. Zoic; here, Foundation 1)
+**CS-28 · Things won tend to get lost again; things asked get asked again. [INT]** (home: another CoCivium book; here, Foundation 1)
 
 In the novel it is a character's line, offered in story. Here the same idea is a principle: consent is "asked, not assumed". *Wrong if:* arrangements imposed by winning prove as durable as ones agreed by asking, in comparable cases. CoCivium has not yet checked this against the literature. *Review:* every living edition.
 

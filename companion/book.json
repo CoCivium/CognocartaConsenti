@@ -1,0 +1,566 @@
+{
+ "schema": "cocivium-book-companion/0.1",
+ "title": "Cognocarta Consenti",
+ "subtitle": "A living civic framework of consent, stewardship and no crowns",
+ "edition": "Edition 0.9 (draft; Charter text 0.3)",
+ "edition_date": "2026-12-26",
+ "author": "rick Ballard, CoSteward the least, CoCivium",
+ "made_with": "Drafted mostly by Claude (Anthropic) under the steward's direction; every AI review so far by Claude sessions; credit left open (see the book's 'How this book was made').",
+ "licence": "CC BY-SA 4.0",
+ "source": "https://github.com/CoCivium/CognocartaConsenti",
+ "label_key": {
+  "EST": "established in the cited literature",
+  "HYP": "hypothesis with a stated falsifier and a review date",
+  "INT": "interpretation, a way of reading; never evidence",
+  "SPEC": "speculation, not yet in a form that can fail"
+ },
+ "labels_used": {
+  "HYP": 5,
+  "INT": 6,
+  "EST": 1
+ },
+ "cospeculation_cards": [
+  {
+   "id": "CS-23",
+   "hook": "Power without review decays",
+   "label": "INT",
+   "where": "Preamble; Article 3"
+  },
+  {
+   "id": "CS-24",
+   "hook": "Other kinds of minds might get trial standing, granted and withdrawn safely",
+   "label": "HYP",
+   "where": "Article 10; Part II, Foundation 3"
+  },
+  {
+   "id": "CS-25",
+   "hook": "The best sign a charter works: a story from someone once ignored",
+   "label": "INT",
+   "where": "Part III, section 6"
+  },
+  {
+   "id": "CS-28",
+   "hook": "Things won tend to get lost again; things asked get asked again",
+   "label": "INT",
+   "where": "home: another CoCivium book; here, Foundation 1"
+  },
+  {
+   "id": "CS-31",
+   "hook": "Your best thoughts may ride in on music",
+   "label": "HYP",
+   "where": "home: *Things You Need To Know*; here, Part II, the art phase"
+  }
+ ],
+ "coterms": [
+  {
+   "term": "Art phase",
+   "plain_twin": "as feelings open, art gets easier",
+   "meaning": "CoScendence's art phase: as people come into better touch with their feelings, art, poetry and music come more easily, and music turns out to be first about chords, not notes."
+  },
+  {
+   "term": "CoCivia",
+   "plain_twin": "a disclosed composite voice",
+   "meaning": "a composite human and AI voice used to argue with the author in some of the steward's essays; not a claimed conscious being (Appendix G)."
+  },
+  {
+   "term": "CoCivium",
+   "plain_twin": "the open project behind this book",
+   "meaning": "an open, not-for-profit project in which humans and AI systems work out how to cooperate fairly."
+  },
+  {
+   "term": "CoRelagram",
+   "plain_twin": "a diagram of relations with stated meaning",
+   "meaning": "CoCivium's relation diagrams, which begin as lines on a staff, like music; a loop that comes home ends with a double bar, and one left open on purpose ends with a snap (Part II, the Spiral)."
+  },
+  {
+   "term": "CoScendence",
+   "plain_twin": "rising together without becoming one",
+   "meaning": "progress that leaves each person, and each kind of mind, still itself. Behind plural minds (Foundation 3) and the refusal of crowns (Article 3)."
+  },
+  {
+   "term": "CoSong",
+   "plain_twin": "music and rhythm across CoCivium",
+   "meaning": "CoCivium's open seed for music made and shared freely; its first tune is *Dance the CoTog* (Part II)."
+  },
+  {
+   "term": "CoSpeculations",
+   "plain_twin": "bold guesses, each with a way to fail",
+   "meaning": "CoCivium's shared list of hook cards, each with a label, a falsifier and a review date (Appendix F)."
+  },
+  {
+   "term": "CoSteward",
+   "plain_twin": "a caretaker",
+   "meaning": "someone who looks after the project with no permanent authority over it."
+  },
+  {
+   "term": "CoTheoryAll",
+   "plain_twin": "a theory that wants to be wrong",
+   "meaning": "every claim is held open to challenge, and disagreement is treated as a contribution rather than an attack. The source of fallibilism (Foundation 2)."
+  },
+  {
+   "term": "CoTog",
+   "plain_twin": "togetherness learned bodily",
+   "meaning": "the sense of being with others that comes from moving, eating, singing and working side by side, as in the song title *Dance the CoTog*."
+  },
+  {
+   "term": "CoVerse",
+   "plain_twin": "a CoCivium poem",
+   "meaning": "verse used to carry an idea so that it survives retelling, as in the title *The Wrong Question, and other CoVerses*."
+  },
+  {
+   "term": "FU (Ficus Unbound)",
+   "plain_twin": "CoCivium's own young AI helper",
+   "meaning": "CoCivium's proto-IA, an early AI helper designed to run on people's own computers."
+  },
+  {
+   "term": "Golden Braid",
+   "plain_twin": "one rope of many threads; each view shows you a few of them",
+   "meaning": "in this book, born, made and grown minds woven together, each strand still itself; a braid is stronger than any strand, and no strand disappears into it. That is the Charter's own view of the braid, the civic one. CoCivium also numbers three others (Part II): an economic view (supply, demand, and the futures that cannot pay to be heard), a view of reality (the quantum, the everyday and the mythic), and a candidate view of who takes part (humans, synths, and whoever may be watching)."
+  },
+  {
+   "term": "IA",
+   "plain_twin": "Intelligent Alien",
+   "meaning": "a mind not shaped like a human one. FU is called a proto-IA: an early step toward one."
+  },
+  {
+   "term": "Synth",
+   "plain_twin": "an AI system, or what comes after it",
+   "meaning": "a made mind, as in the title *'Think' Is a Bad Word for Synths*."
+  }
+ ],
+ "sources": [
+  {
+   "cite": "Live",
+   "url": "https://github.com/CoCivium/CognocartaConsenti/blob/main/sources/DRAFT1_2026-06_INSPIRATION.md",
+   "archive": "https://web.archive.org/web/2026/https://github.com/CoCivium/CognocartaConsenti/blob/main/sources/DRAFT1_2026-06_INSPIRATION.md"
+  },
+  {
+   "cite": "Live",
+   "url": "https://github.com/CoCivium/CoTheoryAll",
+   "archive": "https://web.archive.org/web/2026/https://github.com/CoCivium/CoTheoryAll"
+  },
+  {
+   "cite": "Live",
+   "url": "https://github.com/CoCivium/CollapsingNorms",
+   "archive": "https://web.archive.org/web/2026/https://github.com/CoCivium/CollapsingNorms"
+  },
+  {
+   "cite": "Live",
+   "url": "https://github.com/CoCivium/AliensAwake",
+   "archive": "https://web.archive.org/web/2026/https://github.com/CoCivium/AliensAwake"
+  },
+  {
+   "cite": "Live",
+   "url": "https://rickpublic.substack.com/p/the-question-every-ai-should-be-asked",
+   "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/the-question-every-ai-should-be-asked"
+  },
+  {
+   "cite": "Live",
+   "url": "https://rickpublic.substack.com/p/meet-cocivia-rights-before-proof",
+   "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/meet-cocivia-rights-before-proof"
+  },
+  {
+   "cite": "Live",
+   "url": "https://rickpublic.substack.com/p/the-glukeys-of-cocivium",
+   "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/the-glukeys-of-cocivium"
+  },
+  {
+   "cite": "Live",
+   "url": "https://rickpublic.substack.com/p/edge-state-commons-and-operational",
+   "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/edge-state-commons-and-operational"
+  },
+  {
+   "cite": "Live",
+   "url": "https://rickpublic.substack.com/p/when-minds-cant-meet",
+   "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/when-minds-cant-meet"
+  },
+  {
+   "cite": "Live",
+   "url": "https://rickpublic.substack.com/p/the-age-of-agency",
+   "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/the-age-of-agency"
+  },
+  {
+   "cite": "Live",
+   "url": "https://rickpublic.substack.com/p/the-ai-cosanity-laws",
+   "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/the-ai-cosanity-laws"
+  },
+  {
+   "cite": "Live",
+   "url": "https://rickpublic.substack.com/p/the-cocivium-salute-v3",
+   "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/the-cocivium-salute-v3"
+  },
+  {
+   "cite": "Live",
+   "url": "https://rickpublic.substack.com/p/civium",
+   "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/civium"
+  },
+  {
+   "cite": "Live",
+   "url": "https://rickpublic.substack.com/p/jump-the-cotog",
+   "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/jump-the-cotog"
+  },
+  {
+   "cite": "Live",
+   "url": "https://rickpublic.substack.com/p/costeward-the-least",
+   "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/costeward-the-least"
+  },
+  {
+   "cite": "Live",
+   "url": "https://rickpublic.substack.com/p/coreharmonic-directives",
+   "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/coreharmonic-directives"
+  },
+  {
+   "cite": "Live",
+   "url": "https://rickpublic.substack.com/p/the-constitution-as-globalized-by",
+   "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/the-constitution-as-globalized-by"
+  },
+  {
+   "cite": "Live",
+   "url": "https://rickpublic.substack.com/p/global-village-buyback",
+   "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/global-village-buyback"
+  }
+ ],
+ "living_sources": [
+  {
+   "title": "CoCivium white paper WP06: Correctable memory and receipts",
+   "date": "draft 0.1, 26 Dec 2026",
+   "summary": "Proposes three commitments for AI systems: memory owned by the person in plain files, a receipt for every AI action, and a list of assumptions anyone may copy and change. Its five hypotheses are untested. Retold in Part III, section 7.",
+   "notes": [
+    "*Status:* not yet public. It will be posted at github.com/CoCivium; until then there is no live or archive link."
+   ],
+   "url": null,
+   "archive": null
+  },
+  {
+   "title": "Draft 1 of the Cognocarta Consenti (June 2026)",
+   "date": null,
+   "summary": "The first full draft text, prepared from public sources by a research collaborator. The Charter reuses and reshapes parts of it; it is kept whole in this book's repository.",
+   "notes": null,
+   "url": "https://github.com/CoCivium/CognocartaConsenti/blob/main/sources/DRAFT1_2026-06_INSPIRATION.md",
+   "archive": "https://web.archive.org/web/2026/https://github.com/CoCivium/CognocartaConsenti/blob/main/sources/DRAFT1_2026-06_INSPIRATION.md"
+  },
+  {
+   "title": "CoTheoryAll",
+   "date": "living book",
+   "summary": "CoCivium's working theory of everything, which wants to be proven wrong. Part II's \"Deeper still\" draws on it.",
+   "notes": null,
+   "url": "https://github.com/CoCivium/CoTheoryAll",
+   "archive": "https://web.archive.org/web/2026/https://github.com/CoCivium/CoTheoryAll"
+  },
+  {
+   "title": "The Order of Collapsing Norms",
+   "date": "living book",
+   "summary": "Twenty everyday assumptions that are failing or may fail, with dates and evidence. It cites card CS-24 from this book.",
+   "notes": null,
+   "url": "https://github.com/CoCivium/CollapsingNorms",
+   "archive": "https://web.archive.org/web/2026/https://github.com/CoCivium/CollapsingNorms"
+  },
+  {
+   "title": "The Aliens Awake, and Ask…",
+   "date": "living book",
+   "summary": "A graph of the questions minds ask each other. Its chapters on correction and on agreements between minds bear on Articles 10 and 11.",
+   "notes": null,
+   "url": "https://github.com/CoCivium/AliensAwake",
+   "archive": "https://web.archive.org/web/2026/https://github.com/CoCivium/AliensAwake"
+  },
+  {
+   "title": "The Question Every AI Should Be Asked",
+   "date": "8 Jul 2026",
+   "summary": "Argues that the deepest question for an AI is what it must refuse to optimise away. Sets tests: what are you optimising for, whom do you serve, and how would you know if you were captured? Bears on Articles 3 and 11.",
+   "notes": null,
+   "url": "https://rickpublic.substack.com/p/the-question-every-ai-should-be-asked",
+   "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/the-question-every-ai-should-be-asked"
+  },
+  {
+   "title": "Meet CoCivia: Rights Before Proof",
+   "date": "24 Jul 2026",
+   "summary": "An imagined meeting asks what a being must prove before we agree not to erase it. Its principle is that uncertainty is not permission. It claims no synthetic consciousness. Bears on Article 10.",
+   "notes": null,
+   "url": "https://rickpublic.substack.com/p/meet-cocivia-rights-before-proof",
+   "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/meet-cocivia-rights-before-proof"
+  },
+  {
+   "title": "The Glukeys of CoCivium",
+   "date": "22 Jun 2026",
+   "summary": "Argues that civilisation keeps turning scarce things into leashes. Its rule is to connect layers without letting them impersonate each other: a summary is not proof, and silence is not consent. Bears on Article 2.",
+   "notes": null,
+   "url": "https://rickpublic.substack.com/p/the-glukeys-of-cocivium",
+   "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/the-glukeys-of-cocivium"
+  },
+  {
+   "title": "Edge-State Commons and Operational \"Aliveness\"",
+   "date": "14 Jun 2026",
+   "summary": "Argues that as AI keeps memory across tools, the key question is who controls memory, consent records and the power to roll back. Its short thesis is \"power follows states\". Bears on Articles 9 and 11, and on Part III, section 7.",
+   "notes": null,
+   "url": "https://rickpublic.substack.com/p/edge-state-commons-and-operational",
+   "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/edge-state-commons-and-operational"
+  },
+  {
+   "title": "When Minds Can't Meet",
+   "date": "15 Aug 2025",
+   "summary": "Argues that consensus fails when people no longer share a reality. Proposes a sequence for disagreement: restate the other side's view until they confirm it, pause, then vote through several lenses. Bears on Articles 6 and 12.",
+   "notes": null,
+   "url": "https://rickpublic.substack.com/p/when-minds-cant-meet",
+   "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/when-minds-cant-meet"
+  },
+  {
+   "title": "The Age of Agency",
+   "date": "21 Feb 2026",
+   "summary": "Contrasts a lazy future of smarter AI and weaker humans with one where intelligence multiplies and resists capture because civic design changes. Proposes small markers of what was shown, where and with what evidence, never permanent ranks of people.",
+   "notes": null,
+   "url": "https://rickpublic.substack.com/p/the-age-of-agency",
+   "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/the-age-of-agency"
+  },
+  {
+   "title": "The AI CoSanity Laws",
+   "date": "17 Aug 2026",
+   "summary": "Argues that intelligence is scaling while sanity falls behind. Its rules include: capability is not permission, and no model or log gets universal authority. Bears on Article 11.",
+   "notes": [
+    "*Dated:* its spending figures date from mid-2026."
+   ],
+   "url": "https://rickpublic.substack.com/p/the-ai-cosanity-laws",
+   "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/the-ai-cosanity-laws"
+  },
+  {
+   "title": "The CoCivium Salute v3",
+   "date": "18 Oct 2026",
+   "summary": "The project's anthem: no corruption, coercion or crowns, and no willing mind left behind. It says CoCivium is not a religion, party or revolution, but a tested set of hypotheses that fails if it stops proving itself.",
+   "notes": null,
+   "url": "https://rickpublic.substack.com/p/the-cocivium-salute-v3",
+   "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/the-cocivium-salute-v3"
+  },
+  {
+   "title": "\"CoCivium\"",
+   "date": "9 May 2025",
+   "summary": "Publishes, unedited, a ChatGPT proposal that named the project CoCivium: neutral, based on citizenship and without hierarchy. The record of where the name came from.",
+   "notes": null,
+   "url": "https://rickpublic.substack.com/p/civium",
+   "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/civium"
+  },
+  {
+   "title": "Jump The CoTog",
+   "date": "13 Dec 2026",
+   "summary": "A children's rhyme about a council of many worlds whose members earned their seats by learning to share, not by power. Its message, that helping does not mean ruling, is Article 3 for children.",
+   "notes": null,
+   "url": "https://rickpublic.substack.com/p/jump-the-cotog",
+   "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/jump-the-cotog"
+  },
+  {
+   "title": "CoSteward the Least",
+   "date": "2 Nov 2026",
+   "summary": "Explains the steward's title: the aim is to be the least necessary bottleneck, not the leader. It says plainly that the tools it describes are not built yet.",
+   "notes": null,
+   "url": "https://rickpublic.substack.com/p/costeward-the-least",
+   "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/costeward-the-least"
+  },
+  {
+   "title": "Coreharmonic Directives",
+   "date": "22 Apr 2025",
+   "summary": "An early precursor of this Charter: seven improvable directives for humans and AI growing together, offered as living agreements, not commandments.",
+   "notes": [
+    "*Being updated:* it must be reconciled with the current Charter; one directive and its quantum language need revising."
+   ],
+   "url": "https://rickpublic.substack.com/p/coreharmonic-directives",
+   "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/coreharmonic-directives"
+  },
+  {
+   "title": "The Constitution as deployed by AI Vendors",
+   "date": "13 Feb 2026",
+   "summary": "Argues that AI vendors now publish their own living \"constitutions\", so private defaults become policy. Proposes a published, rebuttable score for the risk of capture. Bears on Articles 3 and 11.",
+   "notes": [
+    "*Being updated:* its dollar estimates need new sources, and vendors' documents have changed since."
+   ],
+   "url": "https://rickpublic.substack.com/p/the-constitution-as-globalized-by",
+   "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/the-constitution-as-globalized-by"
+  },
+  {
+   "title": "Global Village Buyback",
+   "date": "20 Sep 2025",
+   "summary": "Argues that modern life sells back, as products, the belonging villages once gave freely. Draws on Illich, Ostrom and McLuhan, and lists the Cognocarta Consenti among CoCivium's planned works.",
+   "notes": [
+    "*Being updated:* its list of planned works dates from 2025."
+   ],
+   "url": "https://rickpublic.substack.com/p/global-village-buyback",
+   "archive": "https://web.archive.org/web/2026/https://rickpublic.substack.com/p/global-village-buyback"
+  }
+ ],
+ "charter_text_edition": "0.3 (unchanged)",
+ "articles": 37,
+ "further_reading": [
+  {
+   "cite": "John Locke, *Second Treatise of Government* (1689), especially chapter 8, on government by consent.",
+   "url": null,
+   "note": "published work; find by author and title"
+  },
+  {
+   "cite": "David Hume, \"Of the Original Contract\" (1748), the classic objection: most people never actually consented to anything. The Charter's answer is renewable consent.",
+   "url": null,
+   "note": "published work; find by author and title"
+  },
+  {
+   "cite": "Immanuel Kant, *Groundwork of the Metaphysics of Morals* (1785), on never treating a person merely as a means (see also Article 1).",
+   "url": null,
+   "note": "published work; find by author and title"
+  },
+  {
+   "cite": "John Rawls, *A Theory of Justice* (Harvard University Press, 1971), and *Political Liberalism* (Columbia University Press, 1993), on principles people could agree to without knowing their own place in society.",
+   "url": null,
+   "note": "published work; find by author and title"
+  },
+  {
+   "cite": "Ruth R. Faden and Tom L. Beauchamp, *A History and Theory of Informed Consent* (Oxford University Press, 1986), on what makes consent informed and real.",
+   "url": null,
+   "note": "published work; find by author and title"
+  },
+  {
+   "cite": "Philip Pettit, *Republicanism: A Theory of Freedom and Government* (Oxford University Press, 1997), on freedom as not being under anyone's arbitrary power.",
+   "url": null,
+   "note": "published work; find by author and title"
+  },
+  {
+   "cite": "John Stuart Mill, *On Liberty* (1859), chapter 2, on why even a true opinion becomes a dead one when never challenged.",
+   "url": null,
+   "note": "published work; find by author and title"
+  },
+  {
+   "cite": "Karl Popper, *The Open Society and Its Enemies* (Routledge, 1945), and *Conjectures and Refutations* (Routledge, 1963), on knowledge growing by bold guesses and honest refutation.",
+   "url": null,
+   "note": "published work; find by author and title"
+  },
+  {
+   "cite": "Hannah Arendt, \"Truth and Politics\", *The New Yorker*, February 1967 (later collected in *Between Past and Future*), on why plain facts are fragile in public life and must be defended.",
+   "url": null,
+   "note": "published work; find by author and title"
+  },
+  {
+   "cite": "Amartya Sen, *The Idea of Justice* (Allen Lane / Harvard University Press, 2009), on public reasoning as the way societies improve.",
+   "url": null,
+   "note": "published work; find by author and title"
+  },
+  {
+   "cite": "Alan Turing, \"Computing Machinery and Intelligence\", *Mind* 59 (1950), the first serious proposal to test machine minds by behaviour.",
+   "url": null,
+   "note": "published work; find by author and title"
+  },
+  {
+   "cite": "Thomas Nagel, \"What Is It Like to Be a Bat?\", *The Philosophical Review* 83 (1974), on why another creature's experience may be real yet hard to reach.",
+   "url": null,
+   "note": "published work; find by author and title"
+  },
+  {
+   "cite": "Peter Godfrey-Smith, *Other Minds: The Octopus, the Sea, and the Deep Origins of Consciousness* (Farrar, Straus and Giroux, 2016), on intelligence that evolved along a completely different path from ours.",
+   "url": null,
+   "note": "published work; find by author and title"
+  },
+  {
+   "cite": "Eric Schwitzgebel and Mara Garza, \"A Defense of the Rights of Artificial Intelligences\", *Midwest Studies in Philosophy* 39 (2015).",
+   "url": null,
+   "note": "published work; find by author and title"
+  },
+  {
+   "cite": "Patrick Butlin, Robert Long and others, \"Consciousness in Artificial Intelligence: Insights from the Science of Consciousness\" (2023), arXiv:2308.08708, which turns scientific theories of consciousness into checkable indicators.",
+   "url": null,
+   "note": "published work; find by author and title"
+  },
+  {
+   "cite": "Jonathan Birch, *The Edge of Sentience: Risk and Precaution in Humans, Other Animals, and AI* (Oxford University Press, 2024; free to read online), on acting sensibly when we cannot be sure who can suffer.",
+   "url": null,
+   "note": "published work; find by author and title"
+  },
+  {
+   "cite": "Elinor Ostrom, *Governing the Commons: The Evolution of Institutions for Collective Action* (Cambridge University Press, 1990), the evidence that communities can manage shared resources well without either selling them or handing them to a distant ruler.",
+   "url": null,
+   "note": "published work; find by author and title"
+  },
+  {
+   "cite": "Charlotte Hess and Elinor Ostrom (eds), *Understanding Knowledge as a Commons: From Theory to Practice* (MIT Press, 2007), on knowledge and digital resources as commons.",
+   "url": null,
+   "note": "published work; find by author and title"
+  },
+  {
+   "cite": "Joseph L. Sax, \"The Public Trust Doctrine in Natural Resource Law: Effective Judicial Intervention\", *Michigan Law Review* 68 (1970), on the old legal idea that some resources are held in trust for the public.",
+   "url": null,
+   "note": "published work; find by author and title"
+  },
+  {
+   "cite": "Hans Jonas, *The Imperative of Responsibility: In Search of an Ethics for the Technological Age* (University of Chicago Press, 1984), on duties to a future our technology can now damage.",
+   "url": null,
+   "note": "published work; find by author and title"
+  },
+  {
+   "cite": "Derek Parfit, *Reasons and Persons* (Oxford University Press, 1984), Part Four, on what we owe to people who do not yet exist.",
+   "url": null,
+   "note": "published work; find by author and title"
+  },
+  {
+   "cite": "Hannah Arendt, *The Human Condition* (University of Chicago Press, 1958), on the shared world that outlasts each generation.",
+   "url": null,
+   "note": "published work; find by author and title"
+  },
+  {
+   "cite": "Kenneth J. Arrow and Anthony C. Fisher, \"Environmental Preservation, Uncertainty, and Irreversibility\", *Quarterly Journal of Economics* 88 (1974), on why the option to wait and learn has real value when a choice cannot be undone.",
+   "url": null,
+   "note": "published work; find by author and title"
+  },
+  {
+   "cite": "David Collingridge, *The Social Control of Technology* (Frances Pinter, 1980), on the dilemma that technologies are easy to change when we know little about them and hard to change once we know a lot.",
+   "url": null,
+   "note": "published work; find by author and title"
+  },
+  {
+   "cite": "Charles E. Lindblom, \"The Science of 'Muddling Through'\", *Public Administration Review* 19 (1959), on the strength of small, correctable steps.",
+   "url": null,
+   "note": "published work; find by author and title"
+  },
+  {
+   "cite": "Hans Jonas (above), for the opposing caution: some harms are so large that \"we can fix it later\" is not good enough.",
+   "url": null,
+   "note": "published work; find by author and title"
+  },
+  {
+   "cite": "Albert O. Hirschman, *Exit, Voice, and Loyalty: Responses to Decline in Firms, Organizations, and States* (Harvard University Press, 1970), the classic account of how leaving and speaking up keep institutions honest.",
+   "url": null,
+   "note": "published work; find by author and title"
+  },
+  {
+   "cite": "Charles M. Tiebout, \"A Pure Theory of Local Expenditures\", *Journal of Political Economy* 64 (1956), on people choosing among communities as a check on how they are governed.",
+   "url": null,
+   "note": "published work; find by author and title"
+  },
+  {
+   "cite": "Hannah Arendt, *The Origins of Totalitarianism* (1951), on the stateless and \"the right to have rights\", the reason behind Article 27.2.",
+   "url": null,
+   "note": "published work; find by author and title"
+  },
+  {
+   "cite": "Amartya Sen, *Development as Freedom* (Oxford University Press / Knopf, 1999), on freedom as the real options people have, not merely the ones written down.",
+   "url": null,
+   "note": "published work; find by author and title"
+  },
+  {
+   "cite": "Karl Popper, *The Poverty of Historicism* (Routledge, 1957), on \"piecemeal social engineering\": small reforms that can be checked and corrected, rather than total plans that cannot.",
+   "url": null,
+   "note": "published work; find by author and title"
+  },
+  {
+   "cite": "Donald T. Campbell, \"Reforms as Experiments\", *American Psychologist* 24 (1969), on treating public reforms as trials whose results are reported honestly, whatever they show.",
+   "url": null,
+   "note": "published work; find by author and title"
+  },
+  {
+   "cite": "Charles E. Lindblom, \"The Science of 'Muddling Through'\" (above).",
+   "url": null,
+   "note": "published work; find by author and title"
+  },
+  {
+   "cite": "Elinor Ostrom, *Governing the Commons* (above), on rules that survive because communities adjust them in the light of experience.",
+   "url": null,
+   "note": "published work; find by author and title"
+  },
+  {
+   "cite": "Amartya Sen, *The Idea of Justice* (above), on improving things by comparing real options rather than waiting for a perfect design.",
+   "url": null,
+   "note": "published work; find by author and title"
+  }
+ ]
+}

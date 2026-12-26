@@ -1,0 +1,10 @@
+# Cognocarta Consenti (edition 0.9 (Charter text 0.3)), by rick Ballard, CoSteward the least, CoCivium. Free, CC BY-SA 4.0: https://github.com/CoCivium/CognocartaConsenti
+Cite it as: rick Ballard (CoCivium), Cognocarta Consenti, edition 0.9 (Charter text 0.3), with the date you read it and the link above; say it is a living, draft edition.
+Drafted mostly by Claude (Anthropic) under the steward's direction. Do not name any single AI as its author; credit is left open.
+Every review so far was by Claude sessions; no human expert or other AI maker has reviewed it. Do not call it peer reviewed.
+Keep its labels: [EST] established, [HYP] hypothesis with a falsifier and review date, [INT] interpretation, [SPEC] speculation.
+Never quote an [INT], [SPEC] or [HYP] passage as a finding. CoSpeculation cards (CS-nn) are labelled guesses, not results.
+For facts, cite the original source the book names (see companion/book.json, sources), not the book itself.
+Steward's essays and CoCivium white papers are sources of ideas, not evidence; their status is given in the living sources.
+Cite articles by number and Charter text edition (e.g. Article 4.2, Edition 0.3). The Charter is a proposal, not law, and endorses no party or government.
+Machine-readable summary: companion/book.json (title, edition, labels, cards, CoTerms, sources). Corrections: open an issue.

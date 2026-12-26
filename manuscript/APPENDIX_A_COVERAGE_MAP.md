@@ -1,5 +1,7 @@
 # Appendix A. Coverage Map
 
+*Skip if…* you do not need to know how the Charter compares with the world's constitutions.
+
 *How completely does this charter cover what constitutions cover? This appendix answers that question in the open, so anyone can check.*
 
 ## How the map was made
