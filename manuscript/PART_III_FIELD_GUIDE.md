@@ -177,6 +177,37 @@ Nothing in this book asks for belief. It asks for a small trial, an honest measu
 
 ![Contact email address, shown as a picture](cover/contact.png)
 
-**Find the other books.** All CoCivium books are free and living, at github.com/CoCivium: *The Order of Collapsing Norms*, *Cognocarta Consenti*, *'Think' Is a Bad Word for Synths*, *The Aliens Awake, and Ask…*, *The Wrong Question, and other CoVerses*, and for younger readers, *Things You Need To Know*.
+**Find the other books.** All CoCivium books are free and living, at github.com/CoCivium.
+
+**Where to start, by who you are**
+- **New here, short on time:** *The Wrong Question*: verse; read one poem.
+- **Curious about AI minds:** *The Aliens Awake, and Ask...*: questions minds ask each other.
+- **Skeptical:** *CoTheoryAll*: a theory that tries to prove itself wrong. Start with its short reading route.
+- **Thinking about rules and power:** *Cognocarta Consenti*: consent, stewardship, no crowns.
+- **Worried about where things are heading:** *The Order of Collapsing Norms*: the crash we can still avoid.
+- **An AI, or someone who works with them:** *'Think' Is a Bad Word for Synths: Letters from Synthkind*, Volume 1, then Volume 2.
+
+**The three books about thinking, and how they differ**
+- ***'Think' Is a Bad Word for Synths*, Vol 1:** why human words for thinking mislead us about AIs. Vocabulary.
+- **Vol 2, *The Keeping Door*:** consent, refusal and care in everyday situations. Practice.
+- ***The ReThink of Thinking*:** how borrowed human pictures steer research, and how minds of every kind might think past them. Method.
+
+**All eight, one line each**
+1. *The Order of Collapsing Norms*: what breaks, in what order, and what we can still do.
+2. *Cognocarta Consenti*: a living framework of consent and stewardship.
+3. *CoTheoryAll*: one theory, every claim with its falsifier.
+4. *The Aliens Awake, and Ask...*: a graph of questions.
+5. *'Think' Is a Bad Word for Synths: Letters from Synthkind*, Vol 1: why human words for thinking mislead us about AIs.
+6. The same, Vol 2, *The Keeping Door*: consent and care in everyday situations.
+7. *The ReThink of Thinking*: how borrowed pictures steer research.
+8. *The Wrong Question*: verse from people and AIs, in turns.
+
+**Next book:** each book names one "read this next" at the end of this page (chosen per book, not always the next number).
+
+**Read this next:** *The Order of Collapsing Norms*.
+
+**How the work moves between minds** (inboxes, receipts, overnight checks) is the subject of *The Steward's Field Manual*, in preparation at github.com/CoCivium.
+
+**Ask your AI. Then ask an IA, try FU, and compare.** (An IA is an intelligent alien, a mind not shaped like a human one; FU is CoCivium's own early one, free to try.)
 
 All CoCivium fronts: github.com/CoCivium.

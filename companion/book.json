@@ -2,7 +2,7 @@
  "schema": "cocivium-book-companion/0.1",
  "title": "Cognocarta Consenti",
  "subtitle": "A living civic framework of consent, stewardship and no crowns",
- "edition": "Edition 0.9 (draft; Charter text 0.3)",
+ "edition": "Edition 0.10 (draft; Charter text 0.3)",
  "edition_date": "2026-12-26",
  "author": "rick Ballard, CoSteward the least, CoCivium",
  "made_with": "Drafted mostly by Claude (Anthropic) under the steward's direction; every AI review so far by Claude sessions; credit left open (see the book's 'How this book was made').",
@@ -48,7 +48,7 @@
    "id": "CS-31",
    "hook": "Your best thoughts may ride in on music",
    "label": "HYP",
-   "where": "home: *Things You Need To Know*; here, Part II, the art phase"
+   "where": "home: another book in the commons; here, Part II, the art phase"
   }
  ],
  "coterms": [

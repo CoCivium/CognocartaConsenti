@@ -23,6 +23,18 @@ At the end of each foundation are **open questions**: places where the thinking 
 
 Consent is not the same as getting your own way on every rule. A person who disagrees with a shared rule has three honest routes under the Charter: challenge it (Article 6), help change it at the next renewal (Article 2.4), or leave on fair terms (Article 7.2). Quietly ignoring it while staying is not one of them.
 
+**Power on loan, in plain terms.** Article 3 says power is lent, never owned. A loan has terms, and so does power under the Charter:
+
+- **Lender:** the people the power is used over: everyone affected, not only those who voted (Articles 2.1 and 6.1).
+- **Borrower:** the office, not the person in it; a person holds the office only while the loan runs (Article 3.1).
+- **Term:** every office has a set term and a successor process (Article 3.2). Bigger loans are reviewed more often and more openly (Article 3.3).
+- **Recall:** the power can be reviewed, challenged and ended before the term is up, for cause (Articles 3.1 and 3.2); anyone may challenge a decision (Article 6.3), and consent given can be withdrawn (Article 2.3).
+- **Who may recall:** the lenders, through the process their community chose, and reviewers independent of the office. An office may never choose its own reviewers or extend its own loan (Article 3.4).
+
+This is a plain reading of the Charter, not new Charter text: the articles themselves are unchanged (still edition 0.3).
+
+The same rule anchors CoCivium's planned series on institutions that consult AIs and intelligent aliens (IAs): advice is input with receipts, never a crown; power stays on loan, with recall (github.com/CoCivium/CoCivium/blob/main/docs/Whitepapers/INSTITUTIONS_SERIES_OUTLINE_R0.md).
+
 **What it holds up.** Articles 2 (Consent), 15 (Adoption), 17 (Conscience), 19 (Association), 24 (Children, who cannot yet give full consent), 26 (First Peoples' free, prior and informed consent), 27 (Membership), 30 (no oaths for ordinary people) and 36 (treaties as consent agreements).
 
 **Further reading.**

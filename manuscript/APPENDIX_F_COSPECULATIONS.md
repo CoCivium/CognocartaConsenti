@@ -26,7 +26,7 @@ Any number that becomes a target will be gamed, so pair every measure with an ac
 
 In the novel it is a character's line, offered in story. Here the same idea is a principle: consent is "asked, not assumed". *Wrong if:* arrangements imposed by winning prove as durable as ones agreed by asking, in comparable cases. CoCivium has not yet checked this against the literature. *Review:* every living edition.
 
-**CS-31 · Your best thoughts may ride in on music. [HYP]** (home: *Things You Need To Know*; here, Part II, the art phase)
+**CS-31 · Your best thoughts may ride in on music. [HYP]** (home: another book in the commons; here, Part II, the art phase)
 
 The art phase of CoScendence, in Part II, is a related observation, based on personal experience, not a finding. *Wrong if:* people generating ideas after music that moves them do no better on rated originality than after silence or neutral sound. *Review:* end of 2031 (lapse rule).
 

@@ -4,6 +4,10 @@
 
 *Charter text Edition 0.3, December 2026. Each article opens with a single line meant to be remembered; the numbered clauses beneath it are the precise text, written plainly enough to be read by people and by machines alike. Each article states a position, then the options a community may choose from where reasonable people differ. Articles 1 to 15 came first; Articles 16 to 37 were added after checking the Charter against the topics the world's constitutions address (see Appendix A), and three of the earlier articles were clarified at the same time. The reasons behind the articles are set out in Part II, Foundations. Anyone may adopt, adapt, test or fork any article.*
 
+![A plain golden crown sits on a library returns trolley, a blank due-date slip under it.](images/plates/plate1-power-on-loan.png)
+
+*Plate 1. Power is lent, never owned (Article 3). AI-made image, from a CoCivium brief; open credit (Appendix D).*
+
 ## Preamble
 
 We inherit a world we did not make: languages we did not invent, institutions we did not build, freedoms others paid for. Because we inherit together, we answer together.

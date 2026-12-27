@@ -1,6 +1,6 @@
 # Cognocarta Consenti, edition 0.8: image manifest (design rule 22)
 
-Six plates, for ChatGPT (or any image model) to render later. None is in the book yet. Each plate sits at the head of a part or section, never inside an article.
+Six plates, for any image model to render. **Plate 1 is in the book from edition 0.10** (rendered 992 x 1586, under the requested 1600 x 2560; AI-made, disclosed; file images/plates/plate1-power-on-loan.png, sha256 863c9652484fb63e84509cb395863790bb1b467e2578374c58f7c794fbfa7ed3). The others are not yet rendered. Each plate sits at the head of a part or section, never inside an article.
 
 **Shared rules for every plate.** No text in the image except the plate label, set small in a plain sans-serif, bottom left. No real people, real buildings or places, national flags, coats of arms, party colours, brand marks or religious symbols; the Charter names no country and neither may its pictures. No robot clichés. Calm off-white space; readable at phone size. Where a plate uses the CoRelagram staff grammar: threads are straight horizontal lines; events are small open circles on a line; a crossing is a short vertical stroke joining two lines; a loop that comes home ends with a double bar (`||`); a line left open on purpose ends with a snap (`<`), drawn as a small open chevron. Credit line for the colophon: "Plate drawn by [model], from a CoCivium brief; open credit (Appendix D)."
 
